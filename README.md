@@ -85,6 +85,7 @@ modules read the results that module 01 wrote to `data/`.
 | `california_culinary_map.txt` | 210 restaurant descriptions in plain text | sample data |
 | `recipes.json`, `recipe_images/` | 109 recipes and one photo per recipe | sample data |
 | `user_reviews.json` | 10 user reviews with photo links | sample data |
+| `review_images/` | the 9 review photos, one file per photo link | sample data |
 | `restaurants_structured.json` | the 210 restaurants as structured JSON | `01_structured_data/01_...` |
 | `recipes_with_captions.json` | the recipes with a description of each photo | `01_structured_data/02_...` |
 | `user_reviews_with_captions.json` | the reviews with descriptions of their photos | `01_structured_data/02_...` |
@@ -116,3 +117,10 @@ uv run python 04_mcp_integration/03_mcp_host_app/app.py
 Run the notebooks in order (01, then 02, then 03): each module reads what the module before it
 wrote. Choose the `.venv` Python kernel in your editor, or run a notebook from its folder with
 `uv run jupyter nbconvert --to notebook --execute --inplace <notebook>`.
+
+---
+
+## License
+
+The code and the notebooks are under the [MIT License](LICENSE). The sample data in `data/`
+(the restaurant descriptions, recipes, reviews, and photos) is not covered by it.
