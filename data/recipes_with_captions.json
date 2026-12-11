@@ -1,0 +1,2566 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Margherita Pizza",
+    "cuisine": "Italian",
+    "servings": 2,
+    "prep_time": "20 mins",
+    "cook_time": "15 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "1 pizza dough ball (about 260g)",
+      "2 tablespoons tomato sauce",
+      "1 cup shredded mozzarella cheese",
+      "6-8 fresh basil leaves",
+      "1 tablespoon olive oil",
+      "pinch of salt",
+      "optional: grated parmesan"
+    ],
+    "directions": [
+      "Preheat oven to 250°C (482°F) with a baking stone if available.",
+      "Roll out dough to a 12-inch circle on a floured surface.",
+      "Spread tomato sauce evenly over dough, leaving a 1/2-inch border.",
+      "Scatter mozzarella cheese over sauce.",
+      "Bake on the stone for 10-12 minutes until crust is crisp and cheese melts.",
+      "Finish with basil leaves, drizzle with olive oil, and season with salt and optional parmesan.",
+      "Slice and serve immediately."
+    ],
+    "image_description": "This image displays a classic Margherita pizza, characterized by its vibrant red tomato sauce, melted white mozzarella cheese, and fresh green basil leaves arranged on top. The pizza has a golden-brown crust with characteristic charred spots, indicating it was likely cooked in a high-temperature oven. It is served on a wooden cutting board, accompanied by a small bowl of extra tomato sauce and a glass of olive oil, suggesting a traditional Italian presentation. The pizza is cut into slices, with one slice slightly separated, revealing the stretchy cheese beneath."
+  },
+  {
+    "id": 2,
+    "name": "Chicken Tikka Masala",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "25 mins",
+    "cook_time": "40 mins",
+    "total_time": "1 hour 5 mins",
+    "ingredients": [
+      "500g boneless chicken thighs, cubed",
+      "1 cup yogurt",
+      "2 tablespoons lemon juice",
+      "2 teaspoons garam masala",
+      "1 teaspoon ground cumin",
+      "1 teaspoon ground coriander",
+      "1 onion, minced",
+      "2 cloves garlic, minced",
+      "1 tablespoon grated ginger",
+      "1 can (400g) crushed tomatoes",
+      "1 cup heavy cream or coconut cream",
+      "2 tablespoons oil",
+      "Salt to taste",
+      "Fresh cilantro for garnish"
+    ],
+    "directions": [
+      "Marinate chicken in yogurt, lemon juice, garam masala, cumin, coriander, and a pinch of salt for at least 30 minutes.",
+      "In a large pan, heat oil and sauté onion until translucent.",
+      "Add garlic and ginger; cook 1 minute until fragrant.",
+      "Add marinated chicken; cook until browned on all sides.",
+      "Stir in crushed tomatoes and simmer 15 minutes.",
+      "Reduce heat and add cream; simmer 5-10 minutes until sauce thickens.",
+      "Garnish with cilantro and serve with rice or naan."
+    ],
+    "image_description": "This image displays a serving of Chicken Tikka Masala, featuring chunks of charred chicken in a rich, orange-red tomato-based sauce, garnished with fresh cilantro leaves. The dish is presented in a traditional hammered copper karahi with brass handles, resting on a dark slate platter. It is accompanied by a side of white basmati rice and a piece of naan bread, with small bowls of spices visible in the background."
+  },
+  {
+    "id": 3,
+    "name": "Vegetable Stir-Fry with Tofu",
+    "cuisine": "Chinese",
+    "servings": 3,
+    "prep_time": "15 mins",
+    "cook_time": "12 mins",
+    "total_time": "27 mins",
+    "ingredients": [
+      "200g firm tofu, cubed",
+      "1 tablespoon soy sauce",
+      "1 tablespoon cornstarch",
+      "2 tablespoons vegetable oil",
+      "1 cup broccoli florets",
+      "1 red bell pepper, sliced",
+      "1 carrot, julienned",
+      "1 cup snap peas",
+      "2 cloves garlic, minced",
+      "1 tablespoon rice vinegar",
+      "1 tablespoon hoisin sauce",
+      "1 teaspoon sesame oil"
+    ],
+    "directions": [
+      "Toss tofu with soy sauce and cornstarch.",
+      "Heat oil in a wok or large skillet over high heat.",
+      "Fry tofu until golden; remove and set aside.",
+      "Add garlic and vegetables; stir-fry 3-4 minutes until crisp-tender.",
+      "Return tofu to pan; add rice vinegar, hoisin sauce, and sesame oil.",
+      "Cook 1-2 minutes until coated; serve with steamed rice."
+    ],
+    "image_description": "This image displays a serving of vegetable stir-fry with tofu, featuring cubed tofu, broccoli florets, and sliced carrots coated in a glossy, dark brown sauce. The dish is presented in a shallow white bowl, accompanied by a side of steamed white rice and wooden chopsticks. The vibrant green and orange vegetables contrast with the golden-brown tofu, creating a colorful and appetizing presentation."
+  },
+  {
+    "id": 4,
+    "name": "Greek Giouvertsa Salad with Lemon-Oregano Dressing",
+    "cuisine": "Greek",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "0 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "2 cups chopped romaine",
+      "1 cucumber, diced",
+      "1 cup cherry tomatoes, halved",
+      "1/2 red onion, thinly sliced",
+      "1/2 cup Kalamata olives",
+      "1/2 cup feta cheese, crumbled",
+      "2 tablespoons olive oil",
+      "1 tablespoon lemon juice",
+      "1 teaspoon dried oregano",
+      "Salt and pepper to taste"
+    ],
+    "directions": [
+      "Toss romaine, cucumber, tomatoes, onion, olives, and feta in a bowl.",
+      "Whisk olive oil, lemon juice, oregano, salt, and pepper to make dressing.",
+      "Pour dressing over the salad and toss to combine.",
+      "Serve immediately."
+    ],
+    "image_description": "This Greek Giouvertsa Salad is served in a large, shallow beige bowl, featuring a vibrant mix of fresh green lettuce, halved cherry tomatoes, sliced red onions, and chunks of cucumber. The salad is generously topped with crumbled white feta cheese and whole Kalamata olives, with a metal serving spoon resting inside. It is presented on a wooden table alongside a small glass bowl of golden olive oil dressing, a lemon wedge, and fresh oregano sprigs, suggesting a light, uncooked preparation."
+  },
+  {
+    "id": 5,
+    "name": "Spaghetti Aglio e Olio",
+    "cuisine": "Italian",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "200g spaghetti",
+      "4 cloves garlic, thinly sliced",
+      "1/2 teaspoon red pepper flakes",
+      "1/4 cup olive oil",
+      "Fresh parsley, chopped",
+      "Salt to taste",
+      "Grated parmesan to serve"
+    ],
+    "directions": [
+      "Cook spaghetti in salted water until al dente; reserve 1/2 cup pasta water.",
+      "Heat olive oil in a pan; add garlic and red pepper flakes, cook until fragrant and lightly golden.",
+      "Toss pasta with garlic oil, adding reserve water as needed.",
+      "Season, mix in parsley, and serve with parmesan."
+    ],
+    "image_description": "This image displays a serving of Spaghetti Aglio e Olio, a classic Italian pasta dish. The spaghetti is coated in a light, glossy olive oil sauce, garnished with finely chopped fresh parsley, grated Parmesan cheese, and visible pieces of toasted garlic and red chili flakes. The pasta is neatly coiled in a white bowl, with steam rising to indicate it is served hot, and is accompanied by a fork and small dishes of chili flakes and olive oil on a rustic wooden table."
+  },
+  {
+    "id": 6,
+    "name": "Distance-Glazed Salmon with Dill",
+    "cuisine": "American",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "12 mins",
+    "total_time": "22 mins",
+    "ingredients": [
+      "2 salmon fillets",
+      "2 tablespoons honey",
+      "1 tablespoon soy sauce",
+      "1 tablespoon Dijon mustard",
+      "1 tablespoon fresh dill, chopped",
+      "Salt and pepper to taste"
+    ],
+    "directions": [
+      "Preheat oven to 200°C (400°F).",
+      "Mix honey, soy sauce, mustard, and dill.",
+      "Season salmon with salt and pepper; brush with glaze.",
+      "Bake 10-12 minutes until flaky; drizzle remaining glaze over and serve."
+    ],
+    "image_description": "This image displays a large, thick-cut portion of glazed salmon, cooked to a vibrant orange-pink hue with visible flaky layers. The fish is generously coated in a glossy, dark amber glaze and garnished with fresh green dill sprigs and small, round golden beads. It is plated on a dark, reflective serving dish set upon a wooden board, accompanied by lemon wedges, a small bowl of oil, and scattered coarse salt and peppercorns."
+  },
+  {
+    "id": 7,
+    "name": "Tomato Basil Soup",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "25 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "1 tablespoon olive oil",
+      "1 onion, chopped",
+      "2 cloves garlic, minced",
+      "2 cans (400g each) crushed tomatoes",
+      "1 cup vegetable broth",
+      "1/2 cup cream or coconut milk",
+      "Fresh basil, torn",
+      "Salt and pepper to taste"
+    ],
+    "directions": [
+      "Sauté onion and garlic in olive oil until translucent.",
+      "Add crushed tomatoes and broth; simmer 15 minutes.",
+      "Blend until smooth or leave chunky based on preference.",
+      "Stir in cream and basil; season to taste and serve."
+    ],
+    "image_description": "This vibrant image showcases a bowl of smooth, bright red tomato soup, garnished with fresh green basil leaves and a sprinkle of dark herbs. The presentation is enhanced by surrounding ingredients including whole and sliced tomatoes, garlic cloves, a red chili pepper, and a small dish of white salt, all arranged on a light gray surface. The composition highlights the fresh, natural colors of the ingredients, emphasizing the dish's simplicity and freshness."
+  },
+  {
+    "id": 8,
+    "name": "Pad Thai",
+    "cuisine": "Thai",
+    "servings": 2,
+    "prep_time": "20 mins",
+    "cook_time": "15 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "150g rice noodles",
+      "2 tablespoons tamarind paste",
+      "2 tablespoons fish sauce",
+      "1 tablespoon palm sugar or brown sugar",
+      "2 eggs",
+      "200g shrimp or chicken",
+      "1 cup bean sprouts",
+      "2 cloves garlic, minced",
+      "1 lime, cut into wedges",
+      "1/4 cup roasted peanuts, chopped",
+      "1 tablespoon oil",
+      "Chili flakes (optional)"
+    ],
+    "directions": [
+      "Prepare noodles according to package; drain and set aside.",
+      "Mix tamarind paste, fish sauce, and sugar to make sauce.",
+      "Sauté garlic in oil; add shrimp or chicken and cook through.",
+      "Push meat aside, scramble eggs in the pan, then mix with noodles.",
+      "Add sauce and bean sprouts; toss quickly.",
+      "Garnish with peanuts, lime wedges, and chili flakes if desired."
+    ],
+    "image_description": "This image displays a large, generous portion of Pad Thai served on a rustic ceramic plate. The dish features wide, flat rice noodles stir-fried with numerous large, pink shrimp, scrambled egg, bean sprouts, and chopped green onions, all garnished with crushed peanuts and red chili flakes. The presentation is enhanced by a vibrant color palette, with the orange of the shrimp and noodles contrasting against the green of the chives and lime wedges, while surrounding small bowls of spices, garlic, and peanuts suggest a fresh, homemade preparation."
+  },
+  {
+    "id": 9,
+    "name": "Chickpea Falafel with Tahini",
+    "cuisine": "Middle Eastern",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "15 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "2 cups cooked chickpeas",
+      "1 small onion, chopped",
+      "2 cloves garlic",
+      "1/4 cup fresh parsley",
+      "2 tablespoons flour",
+      "1 teaspoon cumin",
+      "1/2 teaspoon coriander",
+      "Salt and pepper",
+      "Oil for frying",
+      "Tahini sauce: 1/4 cup tahini, lemon juice, water"
+    ],
+    "directions": [
+      "Pulse chickpeas, onion, garlic, parsley, flour, and spices until coarse.",
+      "Form into small patties or balls.",
+      "Fry in hot oil until golden and crisp.",
+      "Whisk tahini with lemon juice and water to desired consistency.",
+      "Serve falafel with tahini sauce."
+    ],
+    "image_description": "This image displays a rustic, top-down view of a meal centered on a large ceramic plate holding seven golden-brown, deep-fried chickpea falafel balls. The dish is garnished with fresh green parsley, slices of white and red onion, and a wedge of lemon, with a bowl of creamy beige tahini sauce positioned to the side. The presentation is surrounded by raw ingredients like dried chickpeas, spices, and herbs, creating a warm, earthy color palette dominated by browns, greens, and yellows."
+  },
+  {
+    "id": 10,
+    "name": "Beef Tacos with Salsa Verde",
+    "cuisine": "Mexican",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "15 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "400g ground beef",
+      "1 packet taco seasoning",
+      "8 corn tortillas",
+      "1 cup salsa verde",
+      "Shredded lettuce",
+      "Chopped tomatoes",
+      "Grated cheddar or Mexican cheese",
+      "Sour cream (optional)"
+    ],
+    "directions": [
+      "Cook beef with taco seasoning until browned.",
+      "Warm tortillas in a dry skillet.",
+      "Fill tortillas with beef, lettuce, tomatoes, and cheese.",
+      "Top with salsa verde and sour cream if desired."
+    ],
+    "image_description": "This image displays four soft-shell beef tacos arranged neatly on a dark plate, each filled with seasoned ground beef, shredded lettuce, diced tomatoes, shredded cheese, and a generous drizzle of vibrant green salsa verde. The tacos are topped with dollops of white sour cream, creating a striking color contrast against the yellow tortillas and green sauce. In the background, small bowls contain additional toppings like shredded cheese and red salsa, alongside fresh lime wedges and a whole green bell pepper, suggesting a customizable serving style."
+  },
+  {
+    "id": 11,
+    "name": "Pan-Seared Ribeye Steak",
+    "cuisine": "American",
+    "servings": 2,
+    "prep_time": "5 mins",
+    "cook_time": "10 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "2 ribeye steaks (1 inch thick)",
+      "Salt and pepper",
+      "2 tablespoons butter",
+      "2 cloves garlic, smashed",
+      "Fresh thyme sprigs"
+    ],
+    "directions": [
+      "Season steaks with salt and pepper.",
+      "Sear in a hot pan with butter until desired doneness (about 4-5 minutes per side for medium-rare).",
+      "Add garlic and thyme during the last minute, spooning butter over steaks.",
+      "Rest 5 minutes before serving."
+    ],
+    "image_description": "A thick-cut ribeye steak is pan-seared to a medium-rare doneness, showcasing a rich brown crust and a pink, juicy interior. The steak rests in a dark cast-iron skillet alongside sprigs of fresh thyme, cubes of butter, and a pool of rendered fat. The presentation is rustic and dramatic, with a dark background highlighting the vibrant colors of the meat, green herbs, and golden butter, surrounded by small bowls of coarse salt and peppercorns."
+  },
+  {
+    "id": 12,
+    "name": "Lentil Dal with Cumin and Turmeric",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "25 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "1 cup red lentils",
+      "1 small onion, chopped",
+      "2 cloves garlic, minced",
+      "1 teaspoon ground cumin",
+      "1/2 teaspoon turmeric",
+      "1 teaspoon salt",
+      "2 cups water",
+      "1 tablespoon oil",
+      "Fresh cilantro for garnish"
+    ],
+    "directions": [
+      "Rinse lentils until water runs clear.",
+      "Sauté onion and garlic in oil until soft.",
+      "Add cumin and turmeric, cook 1 minute.",
+      "Add lentils and water; simmer 20-25 minutes until soft.",
+      "Season and garnish with cilantro."
+    ],
+    "image_description": "This image displays a hearty portion of lentil dal, featuring whole brown and black lentils simmered in a rich, reddish-orange broth. The dish is garnished with fresh cilantro leaves, sliced cherry tomatoes, a lime wedge, and raw onion rings, with a sprinkle of ground cumin and turmeric visible on top. It is served in a rustic ceramic bowl, surrounded by whole onions, garlic, and a small dish of spice powder, suggesting a freshly prepared, home-style meal."
+  },
+  {
+    "id": 13,
+    "name": "Miso-Glazed Cod with Sesame Rice",
+    "cuisine": "Japanese",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "15 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "2 cod fillets",
+      "2 tablespoons miso paste",
+      "1 tablespoon mirin",
+      "1 tablespoon soy sauce",
+      "1 teaspoon sugar",
+      "1 cup cooked rice",
+      "Sesame seeds and green onions for garnish",
+      "1 teaspoon sesame oil"
+    ],
+    "directions": [
+      "Whisk miso, mirin, soy sauce, and sugar to make glaze.",
+      "Brush cod with glaze and let sit 5 minutes.",
+      "Pan-sear or bake cod until flaky.",
+      "Fluff rice with sesame oil, top with cod, sesame seeds, and green onions."
+    ],
+    "image_description": "This dish features a thick, rectangular slice of cod, cooked with a glossy, caramelized glaze, resting atop a bed of white rice. The presentation is enhanced with a drizzle of dark sauce, a scattering of toasted sesame seeds, and a garnish of thinly sliced green onions. The meal is served in a rustic ceramic bowl, accompanied by small side dishes of soy sauce, sesame seeds, and extra rice, with chopsticks and a wooden spoon placed nearby."
+  },
+  {
+    "id": 14,
+    "name": "Caribbean Jerk Chicken",
+    "cuisine": "Caribbean",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "25 mins",
+    "total_time": "45 mins",
+    "ingredients": [
+      "4 chicken thighs",
+      "2 tablespoons jerk seasoning",
+      "1 tablespoon lime juice",
+      "1 tablespoon olive oil",
+      "Salt to taste"
+    ],
+    "directions": [
+      "Marinate chicken with jerk seasoning, lime juice, olive oil, and salt for 20 minutes.",
+      "Grill or bake until cooked through, about 20-25 minutes.",
+      "Rest briefly and serve with sides like rice and beans."
+    ],
+    "image_description": "This image displays a vibrant serving of Caribbean Jerk Chicken, featuring four large, golden-brown roasted chicken legs and thighs arranged on a rustic wooden platter. The chicken is generously coated in a glossy, reddish-orange marinade and garnished with fresh sprigs of rosemary, visible peppercorns, and slices of lime. The dish is surrounded by an array of traditional accompaniments in small terracotta bowls, including white rice, a rich orange-colored stew, coarse salt, and whole red kidney beans, with star anise and cinnamon sticks scattered nearby. The overall presentation is abundant and colorful, highlighting the deep reds, bright greens, and warm browns of the ingredients."
+  },
+  {
+    "id": 15,
+    "name": "Roasted Tomato and Basil Pasta",
+    "cuisine": "Italian",
+    "servings": 3,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "300g pasta",
+      "3 cups cherry tomatoes, halved",
+      "3 cloves garlic, sliced",
+      "2 tablespoons olive oil",
+      "Fresh basil leaves",
+      "Salt and pepper",
+      "Grated parmesan"
+    ],
+    "directions": [
+      "Roast tomatoes and garlic with olive oil for 15-20 minutes.",
+      "Cook pasta until al dente, reserve 1/2 cup pasta water.",
+      "Toss pasta with roasted tomatoes, add water to loosen if needed.",
+      "Stir in torn basil and parmesan; season to taste."
+    ],
+    "image_description": "This dish features penne pasta tossed with halved roasted cherry tomatoes in varying shades of red and orange, and fresh green basil leaves. The pasta is lightly coated in a glossy sauce, likely olive oil-based, and garnished with shavings of hard cheese and visible flecks of black pepper. The meal is served in a generous portion on a rustic, glazed ceramic plate, surrounded by whole garlic bulbs, fresh basil, and cherry tomatoes on the vine, emphasizing a fresh, Italian-inspired preparation."
+  },
+  {
+    "id": 16,
+    "name": "Paneer Butter Masala",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "250g paneer, cubed",
+      "2 tablespoons butter",
+      "1 onion, finely chopped",
+      "1 teaspoon ginger-garlic paste",
+      "2 tomatoes, pureed",
+      "1/2 cup cream",
+      "1 teaspoon garam masala",
+      "Salt to taste"
+    ],
+    "directions": [
+      "Fry paneer lightly until golden; set aside.",
+      "Sauté onion with butter, add ginger-garlic paste.",
+      "Add tomato puree and simmer 10 minutes.",
+      "Stir in cream, garam masala, and paneer; simmer 5 minutes.",
+      "Season to taste and serve with rice or naan."
+    ],
+    "image_description": "This image displays a generous portion of Paneer Butter Masala, featuring golden-brown, cubed paneer simmered in a rich, vibrant orange-red tomato-based gravy. The dish is garnished with fresh green cilantro leaves and translucent white onion rings, and is served in a large, shallow blue-grey bowl. It is presented as a complete meal, surrounded by accompaniments including a bowl of white rice, several pieces of charred naan bread, and small bowls containing raw ingredients like a whole onion, sliced onions, and various ground spices (turmeric and chili powder)."
+  },
+  {
+    "id": 17,
+    "name": "Falooda (Dessert Drink)",
+    "cuisine": "Indian",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "0 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "2 cups milk",
+      "2 tablespoons rose syrup",
+      "1 tablespoon vermicelli noodles (soaked)",
+      "1 scoop basil seeds (sabja), soaked",
+      "Ice",
+      "Cherries or shredded coconut for garnish"
+    ],
+    "directions": [
+      "In tall glasses, layer milk, rose syrup, soaked vermicelli, and sabja.",
+      "Add ice and garnish with cherries or coconut.",
+      "Serve with a spoon and straw."
+    ],
+    "image_description": "This Falooda dessert drink is presented in two tall, fluted glass cups, showcasing distinct layers of white milk or cream, pink syrup, and translucent vermicelli noodles. The drinks are topped with whipped cream, fresh rose petals, mint leaves, and cherries, with ornate silver spoons inserted for serving. The presentation is enhanced by surrounding bowls containing pink sugar, red powder, and other garnishes, all arranged on a slate tray with scattered rose petals and ice cubes, creating a vibrant and elaborate visual display."
+  },
+  {
+    "id": 18,
+    "name": "Shakshuka",
+    "cuisine": "Mediterranean",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "20 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "1 tablespoon olive oil",
+      "1 onion, chopped",
+      "1 bell pepper, sliced",
+      "2 cloves garlic, minced",
+      "1 can (400g) chopped tomatoes",
+      "1 teaspoon paprika",
+      "1/2 teaspoon cumin",
+      "4 eggs",
+      "Fresh parsley for garnish",
+      "Salt and pepper to taste"
+    ],
+    "directions": [
+      "Sauté onion and pepper in olive oil until soft.",
+      "Add garlic, tomatoes, paprika, and cumin; simmer 10 minutes.",
+      "Make four wells in sauce and crack in eggs.",
+      "Cover and cook until eggs set; garnish with parsley."
+    ],
+    "image_description": "This image displays a vibrant, rustic presentation of Shakshuka, a North African and Middle Eastern dish. A large cast-iron skillet is filled with a rich, red tomato-based sauce, into which several whole eggs have been poached, their bright yellow yolks contrasting with the white. The dish is generously garnished with sliced red and green bell peppers, rings of onion, and fresh herbs, with a wooden spoon resting inside. The surrounding area is artfully scattered with raw ingredients like whole onions, garlic cloves, fresh parsley, and various spices in small bowls, emphasizing the dish's fresh, homemade preparation."
+  },
+  {
+    "id": 19,
+    "name": "Cuban Black Beans and Rice",
+    "cuisine": "Cuban",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "40 mins",
+    "total_time": "55 mins",
+    "ingredients": [
+      "1 cup dried black beans (or 2 cans, drained)",
+      "1 onion, chopped",
+      "2 cloves garlic, minced",
+      "1 bay leaf",
+      "1 teaspoon cumin",
+      "1 tablespoon olive oil",
+      "Rice to serve"
+    ],
+    "directions": [
+      "Soak beans if using dried (overnight recommended).",
+      "Sauté onion and garlic in oil; add beans, bay leaf, cumin, and water.",
+      "Simmer until beans are tender (about 45 minutes for dried).",
+      "Serve over rice."
+    ],
+    "image_description": "This image illustrates the preparation of Cuban Black Beans and Rice, featuring key ingredients like black beans, white rice, chopped onions, and garlic. The final dish is presented on a white plate with a generous portion of cooked black beans surrounding a mound of white rice, garnished with bay leaves and onion slices. The illustration uses a warm color palette with earthy browns and creamy whites, highlighting the traditional and hearty nature of this classic Cuban meal."
+  },
+  {
+    "id": 20,
+    "name": "Beef Bulgogi",
+    "cuisine": "Korean",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "10 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "500g sirloin or flank steak, thinly sliced",
+      "2 tablespoons soy sauce",
+      "1 tablespoon sugar",
+      "1 tablespoon sesame oil",
+      "2 cloves garlic, minced",
+      "1 teaspoon grated ginger",
+      "1 green onion, chopped",
+      "Sesame seeds for garnish"
+    ],
+    "directions": [
+      "Marinate beef with soy sauce, sugar, sesame oil, garlic, and ginger for 15-20 minutes.",
+      "Stir-fry in a hot pan 2-3 minutes until cooked.",
+      "Garnish with green onion and sesame seeds; serve with rice."
+    ],
+    "image_description": "This image displays a generous portion of Beef Bulgogi, featuring thinly sliced beef cooked to a medium-rare doneness, evident from the pink centers. The meat is garnished with white sesame seeds and chopped green onions, and is served in a large, dark skillet over a bed of noodles. The dish is surrounded by various accompaniments, including a bowl of white rice, fresh scallions, garlic cloves, and small bowls containing what appear to be sesame seeds, a red spice, and a light broth, all arranged on a rustic wooden surface."
+  },
+  {
+    "id": 21,
+    "name": "Spanish Paella Valenciana",
+    "cuisine": "Spanish",
+    "servings": 4,
+    "prep_time": "25 mins",
+    "cook_time": "40 mins",
+    "total_time": "1 hour 5 mins",
+    "ingredients": [
+      "1 cup bomba rice or arborio",
+      "200g chicken pieces",
+      "150g chorizo, sliced",
+      "1 onion, chopped",
+      "1 red bell pepper, chopped",
+      "2 tomatoes, chopped",
+      "2 cups chicken broth",
+      "Saffron threads",
+      "Olive oil",
+      "Salt"
+    ],
+    "directions": [
+      "Brown chicken and chorizo in olive oil; set aside.",
+      "Sauté onion and pepper; add tomatoes and cook until soft.",
+      "Add rice, saffron, and broth; bring to boil.",
+      "Return meat, cover, simmer until rice is cooked and liquid absorbed.",
+      "Rest 5 minutes before serving."
+    ],
+    "image_description": "This image displays a large, rustic pan of Spanish Paella Valenciana, featuring golden-yellow saffron-infused rice topped with several roasted chicken pieces, halved cherry tomatoes, and sprigs of rosemary. The dish is garnished with dried red chili peppers and chunks of white onion, creating a vibrant contrast of red, yellow, and green hues. The presentation is hearty and abundant, with the pan surrounded by raw ingredients like whole onions, fresh tomatoes, and bowls of rice and spices, emphasizing the traditional, home-cooked style of the meal."
+  },
+  {
+    "id": 22,
+    "name": "Tom Yum Goong",
+    "cuisine": "Thai",
+    "servings": 3,
+    "prep_time": "15 mins",
+    "cook_time": "15 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "4 cups stock",
+      "2 stalks lemongrass, smashed",
+      "3 kaffir lime leaves",
+      "3-4 slices galangal",
+      "200g shrimp, peeled",
+      "1 cup mushrooms",
+      "2 tablespoons fish sauce",
+      "Lime juice to taste",
+      "Chili paste (optional)"
+    ],
+    "directions": [
+      "Boil stock with lemongrass, lime leaves, and galangal for 10 minutes.",
+      "Add mushrooms and shrimp; cook until shrimp turn pink.",
+      "Season with fish sauce and lime juice; add chili paste if desired."
+    ],
+    "image_description": "This image displays a single-serving portion of Tom Yum Goong, a traditional Thai hot and sour shrimp soup, served in a wide, shallow white ceramic bowl. The clear, amber-colored broth is filled with visible ingredients including two large, cooked shrimp, slices of red chili pepper, fresh cilantro leaves, kaffir lime leaves, a wedge of lime, and several round, pale dumplings or mushrooms. A white ceramic spoon rests in the bowl, and a small side dish of dark red chili paste is visible in the background, suggesting a condiment for adjusting the heat level."
+  },
+  {
+    "id": 23,
+    "name": "Chicken Caesar Salad",
+    "cuisine": "American",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "10 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "2 chicken breasts",
+      "Romaine lettuce",
+      "Croutons",
+      "Parmesan cheese",
+      "Caesar dressing"
+    ],
+    "directions": [
+      "Grill or pan-sear chicken; slice.",
+      "Toss lettuce with dressing and croutons.",
+      "Top with chicken slices and parmesan."
+    ],
+    "image_description": "This Chicken Caesar Salad features a generous portion of sliced, grilled chicken breast with visible char marks, arranged centrally over a bed of crisp romaine lettuce. The dish is topped with golden-brown croutons, halved cherry tomatoes, shaved Parmesan cheese, and a creamy Caesar dressing, all seasoned with cracked black pepper. The vibrant green, red, and white colors are presented in a rustic dark bowl, creating a visually appealing and hearty meal."
+  },
+  {
+    "id": 24,
+    "name": "Moussaka",
+    "cuisine": "Greek",
+    "servings": 4,
+    "prep_time": "30 mins",
+    "cook_time": "60 mins",
+    "total_time": "1 hour 30 mins",
+    "ingredients": [
+      "2 eggplants, sliced",
+      "500g ground lamb",
+      "1 onion, chopped",
+      "2 cloves garlic, minced",
+      "1 can tomatoes",
+      "Bechamel sauce: butter, flour, milk, nutmeg",
+      "Olive oil, salt, pepper"
+    ],
+    "directions": [
+      "Roast eggplant slices until tender.",
+      "Cook lamb with onion and garlic; add tomatoes and season.",
+      "Layer eggplant and meat mixture in dish; top with bechamel.",
+      "Bake until golden and set."
+    ],
+    "image_description": "This image displays a baked Moussaka, a layered casserole featuring alternating slices of eggplant, a rich meat sauce, and a creamy white topping, all baked until golden brown. The dish is presented in a large, dark rectangular baking pan, suggesting a family-style portion. Surrounding the main dish are its raw ingredients, including a whole purple eggplant, fresh red tomatoes, an egg, and small bowls containing spices like paprika, salt, and a creamy sauce base, highlighting the components of the recipe."
+  },
+  {
+    "id": 25,
+    "name": "Shoyu Ramen (Quick)",
+    "cuisine": "Japanese",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "20 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "2 servings ramen noodles",
+      "4 cups chicken broth",
+      "2 tablespoons soy sauce",
+      "1 teaspoon miso paste",
+      "Soft-boiled eggs",
+      "Slices of pork or chicken",
+      "Green onions"
+    ],
+    "directions": [
+      "Simmer broth with soy sauce and miso.",
+      "Cook noodles separately.",
+      "Assemble bowls with broth, noodles, meat, egg, and green onions."
+    ],
+    "image_description": "This Shoyu Ramen is presented in a dark, wide-rimmed bowl, showcasing a generous portion of wavy, thick noodles submerged in a rich, amber-colored broth. The dish is topped with two halves of a soft-boiled egg featuring a jammy yolk, several slices of glazed chashu pork, a pile of chopped green onions, and a small side dish of what appears to be pickled ginger or scallions. The ingredients are arranged neatly around the bowl, creating a visually appealing contrast of colors and textures."
+  },
+  {
+    "id": 26,
+    "name": "Lemon Garlic Shrimp Pasta",
+    "cuisine": "Italian",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "200g linguine",
+      "200g shrimp, peeled",
+      "2 cloves garlic, minced",
+      "1 lemon (zest and juice)",
+      "2 tablespoons olive oil",
+      "Parsley, chopped",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Cook pasta until al dente.",
+      "Sauté garlic in olive oil; add shrimp until pink.",
+      "Toss with pasta, lemon zest/juice, and parsley.",
+      "Season and serve."
+    ],
+    "image_description": "This Lemon Garlic Shrimp Pasta features wide, flat fettuccine noodles tossed with numerous pink, cooked shrimp, vibrant green asparagus tips, and fresh lemon wedges. The dish is seasoned with visible flecks of black pepper and herbs, presented in a generous, mounded portion on a rustic, light-colored ceramic plate. The overall color palette is bright and appealing, dominated by the yellow of the pasta and lemon, the pink of the shrimp, and the green of the asparagus, surrounded by whole garlic bulbs and lemons."
+  },
+  {
+    "id": 27,
+    "name": "Ratatouille",
+    "cuisine": "French",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "45 mins",
+    "total_time": "1 hour 5 mins",
+    "ingredients": [
+      "1 eggplant, cubed",
+      "2 zucchinis, sliced",
+      "1 bell pepper, chopped",
+      "1 onion, chopped",
+      "2 tomatoes, chopped",
+      "2 cloves garlic, minced",
+      "Herbs de Provence",
+      "Olive oil"
+    ],
+    "directions": [
+      "Sauté onion and garlic in olive oil.",
+      "Add vegetables; cook slowly with herbs until tender.",
+      "Season and serve warm or room temp."
+    ],
+    "image_description": "This vibrant Ratatouille features a colorful medley of sliced zucchini, red bell peppers, tomatoes, and purple eggplant, arranged in a circular pattern within a white bowl. The dish is garnished with fresh green herbs, likely basil, and surrounded by whole ingredients including a red bell pepper, an onion, and chili peppers on a wooden cutting board. The presentation emphasizes the natural colors of the vegetables, with a small bowl of peppercorns and a spoon of salt nearby, suggesting a focus on fresh, simple seasoning."
+  },
+  {
+    "id": 28,
+    "name": "Crispy Skin Salmon with Dill Yogurt",
+    "cuisine": "Scandinavian",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "12 mins",
+    "total_time": "22 mins",
+    "ingredients": [
+      "2 salmon fillets",
+      "Salt and pepper",
+      "1 tablespoon butter",
+      "1/2 cup yogurt",
+      "Fresh dill, chopped",
+      "Lemon wedges"
+    ],
+    "directions": [
+      "Season salmon; sear skin-side down in butter until crisp.",
+      "Flip and cook to desired doneness.",
+      "Mix yogurt with dill and a squeeze of lemon; serve with salmon."
+    ],
+    "image_description": "This dish features two portions of pan-seared salmon fillets with crispy, golden-brown skin, garnished with fresh dill sprigs and a sprinkle of coarse salt and pepper. The salmon is served on a rustic ceramic plate alongside lemon wedges and a small bowl of creamy dill yogurt sauce, which is topped with a dusting of paprika. The presentation is enhanced by additional fresh dill and a side of mixed peppercorns, all arranged on a neutral-toned linen napkin with a vintage fork and knife placed beside the plate."
+  },
+  {
+    "id": 29,
+    "name": "Thai Green Curry with Vegetables",
+    "cuisine": "Thai",
+    "servings": 3,
+    "prep_time": "15 mins",
+    "cook_time": "20 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "2 tablespoons green curry paste",
+      "1 can coconut milk",
+      "Assorted vegetables (bell peppers, zucchini, snow peas)",
+      "Tofu or chicken",
+      "Fish sauce to taste",
+      "Basil or cilantro",
+      "Rice to serve"
+    ],
+    "directions": [
+      "Sauté curry paste briefly in oil.",
+      "Add coconut milk and simmer 5 minutes.",
+      "Add protein and vegetables; cook until tender.",
+      "Season with fish sauce and garnish with herbs; serve over rice."
+    ],
+    "image_description": "This vibrant Thai Green Curry is served in a large, dark bowl, featuring a generous portion of white jasmine rice alongside a colorful medley of stir-fried vegetables. The curry contains visible chunks of tofu, sliced zucchini, green beans, and red and yellow bell peppers, all coated in a rich, yellowish-green curry sauce. The dish is garnished with fresh basil leaves and surrounded by whole spices, including peppercorns and chili slices, enhancing its visual appeal."
+  },
+  {
+    "id": 30,
+    "name": "Mango Sticky Rice",
+    "cuisine": "Thai",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "20 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "1 cup glutinous rice",
+      "1 1/2 cups water",
+      "1/2 cup coconut milk",
+      "2 tablespoons sugar",
+      "1 ripe mango, sliced",
+      "Pinch salt"
+    ],
+    "directions": [
+      "Cook rice in water until tender.",
+      "Warm coconut milk with sugar and salt.",
+      "Pour coconut sauce over cooked rice and let absorb.",
+      "Serve with mango slices."
+    ],
+    "image_description": "This image displays a vibrant presentation of Mango Sticky Rice, featuring a bowl of white sticky rice topped with a rich, orange-yellow mango sauce and garnished with fresh green mint leaves. The dish is served alongside a halved mango, meticulously cut into cubes, and a separate slice, highlighting the fruit's bright yellow-orange flesh. The meal is accompanied by small bowls of what appears to be coconut milk or a sweet syrup, and a wooden spoon holding a white granular substance, likely sugar or salt, all arranged on a blue plate with a rustic, hand-drawn aesthetic."
+  },
+  {
+    "id": 31,
+    "name": "Herbed Quinoa Salad",
+    "cuisine": "American",
+    "servings": 3,
+    "prep_time": "15 mins",
+    "cook_time": "15 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "1 cup quinoa, rinsed",
+      "2 cups water",
+      "Cherry tomatoes, halved",
+      "Cucumber, diced",
+      "Parsley and mint, chopped",
+      "Lemon vinaigrette: lemon juice, olive oil, salt, pepper"
+    ],
+    "directions": [
+      "Cook quinoa in water until fluffy; cool.",
+      "Toss with vegetables, herbs, and vinaigrette.",
+      "Chill 10 minutes before serving if desired."
+    ],
+    "image_description": "This herbed quinoa salad features a base of cooked quinoa mixed with sliced cucumbers, halved cherry tomatoes (both red and yellow varieties), and fresh parsley leaves. The dish is presented in a wide, shallow ceramic bowl, showcasing a vibrant mix of green, red, and yellow colors against the neutral background of the quinoa. Garnished with additional fresh herbs and surrounded by lemon wedges and a small bowl of olive oil, the presentation suggests a light, fresh preparation suitable for a single serving or small portion."
+  },
+  {
+    "id": 32,
+    "name": "Beef Shawarma Wrap",
+    "cuisine": "Middle Eastern",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "15 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "400g beef strips",
+      "Shawarma spice blend",
+      "Pita breads",
+      "Tomato, cucumber, onion slices",
+      "Tahini sauce or yogurt sauce"
+    ],
+    "directions": [
+      "Marinate beef with shawarma spices.",
+      "Cook beef in a hot pan until done.",
+      "Fill pitas with beef and vegetables; drizzle with sauce."
+    ],
+    "image_description": "This Beef Shawarma Wrap features a generous portion of sliced, browned beef strips layered with fresh cucumber slices, red tomato wedges, white onion rings, and green lettuce inside a large, char-marked flatbread. The wrap is presented open-faced on a dark slate platter, surrounded by an array of accompaniments including bowls of creamy white sauce, yellowish-brown hummus, and a spice-rubbed oil. The vibrant reds, greens, and browns of the ingredients contrast with the rustic, earthy tones of the serving bowls and the burlap cloth, creating a visually rich and abundant presentation."
+  },
+  {
+    "id": 33,
+    "name": "Pesto Chicken Bake",
+    "cuisine": "Italian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "4 chicken breasts",
+      "3 tablespoons pesto",
+      "1 cup mozzarella, shredded",
+      "Cherry tomatoes",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Season chicken and place in baking dish.",
+      "Top each with pesto, mozzarella, and tomatoes.",
+      "Bake at 200°C (400°F) for 22-25 minutes until chicken is cooked."
+    ],
+    "image_description": "This Pesto Chicken Bake features five seared chicken breasts arranged over a bed of spaghetti noodles in a large, cream-colored ceramic baking dish. The dish is generously topped with dollops of vibrant green pesto, melted white cheese, and roasted cherry tomatoes, creating a colorful contrast against the golden-brown chicken. A small wooden spoon holding extra pesto and a set of cutlery are placed beside the dish, indicating a hearty, family-style portion."
+  },
+  {
+    "id": 34,
+    "name": "Baked Eggplant Parmesan",
+    "cuisine": "Italian",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "40 mins",
+    "total_time": "1 hour",
+    "ingredients": [
+      "2 eggplants, sliced",
+      "1 cup marinara sauce",
+      "1 cup mozzarella, shredded",
+      "1/2 cup parmesan, grated",
+      "Breadcrumbs",
+      "Eggs"
+    ],
+    "directions": [
+      "Dip eggplant slices in egg then breadcrumbs; bake until tender.",
+      "Layer with marinara and cheese; bake until golden."
+    ],
+    "image_description": "This baked eggplant parmesan is presented in a large, rectangular metal baking pan, indicating a family-style portion. The dish features layers of sliced eggplant, a rich red tomato sauce, and a generous topping of shredded white cheese and golden-brown breadcrumbs. The vibrant colors of the deep purple eggplant skin, bright red sauce, and pale cheese create a strong visual contrast, with fresh ingredients like tomatoes, garlic, and herbs arranged around the pan."
+  },
+  {
+    "id": 35,
+    "name": "Moroccan Chickpea Stew",
+    "cuisine": "Moroccan",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "1 onion, chopped",
+      "2 garlic cloves, minced",
+      "1 can chickpeas",
+      "1 can diced tomatoes",
+      "1 teaspoon cumin",
+      "1 teaspoon coriander",
+      "1/2 teaspoon cinnamon",
+      "Olive oil",
+      "Fresh cilantro"
+    ],
+    "directions": [
+      "Sauté onion and garlic; add spices.",
+      "Add chickpeas and tomatoes; simmer 15-20 minutes.",
+      "Garnish with cilantro and serve."
+    ],
+    "image_description": "This Moroccan Chickpea Stew is served in a rustic, patterned ceramic bowl, featuring a hearty portion of plump chickpeas simmered in a rich, reddish-orange tomato-based broth. The dish is garnished with fresh, bright green cilantro leaves and chunks of raw tomato, adding a vibrant color contrast. The presentation is enhanced by surrounding elements like a bottle of olive oil, whole tomatoes, and small bowls of spices, suggesting a traditional and wholesome preparation."
+  },
+  {
+    "id": 36,
+    "name": "Crunchy Cabbage Slaw",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "0 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "1/2 head cabbage, shredded",
+      "1 carrot, shredded",
+      "1/4 cup mayonnaise",
+      "2 tablespoons rice vinegar",
+      "1 teaspoon sugar",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Mix dressing ingredients.",
+      "Toss with shredded cabbage and carrot.",
+      "Chill slightly before serving."
+    ],
+    "image_description": "This image displays a vibrant and fresh 'Crunchy Cabbage Slaw' served in a large, rustic ceramic bowl. The slaw is a colorful mix of finely shredded green cabbage and bright orange carrots, garnished with visible black pepper specks. The presentation is enhanced by surrounding ingredients and condiments, including a bowl of creamy white dressing, a small dish of grated cheese, and a spoonful of coarse salt, all arranged on a wooden cutting board with a striped cloth napkin. The overall color palette is earthy and natural, with the greens and oranges of the slaw contrasting against the muted tones of the tableware and background."
+  },
+  {
+    "id": 37,
+    "name": "Ceviche de Pescado",
+    "cuisine": "Peruvian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "0 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "400g white fish (like sea bass), diced",
+      "Juice of 2 limes",
+      "1/2 red onion, thinly sliced",
+      "Chili peppers, finely chopped",
+      "Cilantro",
+      "Salt to taste"
+    ],
+    "directions": [
+      "Cure fish in lime juice for about 10-15 minutes until opaque.",
+      "Mix with onion, chili, and cilantro; season and serve."
+    ],
+    "image_description": "This image displays a vibrant bowl of Ceviche de Pescado, featuring cubes of raw white fish marinated in a clear citrus-based liquid. The dish is generously topped with fresh, bright green cilantro leaves, translucent rings of red onion, and numerous slices of red chili peppers, with a prominent lime wedge resting on top. The presentation is rustic and abundant, served in a dark ceramic bowl on a wooden surface, surrounded by whole limes, red chilies, and a halved red onion, emphasizing the fresh, raw ingredients."
+  },
+  {
+    "id": 38,
+    "name": "Thai Basil Chicken (Pad Krapow Gai)",
+    "cuisine": "Thai",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "8 mins",
+    "total_time": "18 mins",
+    "ingredients": [
+      "200g minced chicken",
+      "2 cloves garlic, minced",
+      "1 chili, chopped",
+      "1 tablespoon soy sauce",
+      "1 tablespoon fish sauce",
+      "Basil leaves",
+      "Rice to serve"
+    ],
+    "directions": [
+      "Sauté garlic and chili in oil until fragrant.",
+      "Add chicken and cook through.",
+      "Stir in soy and fish sauces; toss with basil until wilted.",
+      "Serve over steamed rice."
+    ],
+    "image_description": "This image displays a serving of Thai Basil Chicken (Pad Krapow Gai) on a patterned plate, featuring bite-sized pieces of chicken stir-fried with vibrant green Thai basil leaves, sliced red chili peppers, and garlic in a glossy, dark soy-based sauce. The dish is served alongside a generous mound of white jasmine rice, creating a balanced and hearty portion. The presentation is enhanced by the contrasting colors of the green herbs, red chilies, and golden-brown chicken against the white rice, with fresh basil leaves and a whole chili pepper artfully placed as garnishes."
+  },
+  {
+    "id": 39,
+    "name": "Caprese Salad",
+    "cuisine": "Italian",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "0 mins",
+    "total_time": "10 mins",
+    "ingredients": [
+      "Tomatoes, sliced",
+      "Fresh mozzarella, sliced",
+      "Fresh basil leaves",
+      "Olive oil",
+      "Balsamic glaze",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Alternate tomato and mozzarella slices on a plate.",
+      "Top with basil; drizzle olive oil and balsamic glaze.",
+      "Season with salt and pepper."
+    ],
+    "image_description": "This Caprese salad features a generous portion of fresh, vibrant red tomato slices layered with thick, white mozzarella cheese and bright green basil leaves. The dish is finished with a drizzle of dark balsamic glaze and a light coating of olive oil, with visible flecks of coarse salt and pepper. It is presented on a rustic white plate, surrounded by a few loose basil leaves and a small bowl of extra balsamic vinegar, creating a colorful and appetizing display."
+  },
+  {
+    "id": 40,
+    "name": "Pumpkin Risotto",
+    "cuisine": "Italian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "40 mins",
+    "total_time": "55 mins",
+    "ingredients": [
+      "1 cup arborio rice",
+      "1 cup pumpkin puree",
+      "1/2 onion, finely chopped",
+      "3 cups vegetable broth",
+      "1/4 cup parmesan",
+      "2 tablespoons butter",
+      "Olive oil"
+    ],
+    "directions": [
+      "Sauté onion in olive oil until translucent.",
+      "Add rice and toast 1-2 minutes.",
+      "Add warm broth gradually, stirring until absorbed.",
+      "Stir in pumpkin puree, butter, and parmesan; season to taste."
+    ],
+    "image_description": "This image displays a rustic, in-progress preparation of pumpkin risotto in a dark, two-handled skillet. The dish features a base of creamy, cooked arborio rice topped with distinct sections of ingredients: a mound of bright orange pumpkin puree with diced cubes, a pile of sliced red onions, a pat of butter melting into a pool of yellow liquid, and a sprinkle of white salt and black pepper. The presentation is enhanced by surrounding elements, including a whole small pumpkin, halved pumpkin, shallots, and small bowls of salt and butter, all arranged on a textured brown cloth."
+  },
+  {
+    "id": 41,
+    "name": "Garlic Butter Shrimp",
+    "cuisine": "American",
+    "servings": 2,
+    "prep_time": "5 mins",
+    "cook_time": "6 mins",
+    "total_time": "11 mins",
+    "ingredients": [
+      "200g shrimp, peeled",
+      "2 tablespoons butter",
+      "2 cloves garlic, minced",
+      "Lemon juice",
+      "Parsley"
+    ],
+    "directions": [
+      "Melt butter; add garlic and cook 1 minute.",
+      "Add shrimp; cook until pink.",
+      "Squeeze lemon juice; garnish with parsley and serve."
+    ],
+    "image_description": "The image displays a rustic, top-down view of a pan of Garlic Butter Shrimp, featuring numerous pink and white shrimp cooked in a rich, golden-brown butter sauce. The dish is generously garnished with whole and sliced cloves of garlic, fresh green parsley, and is surrounded by whole garlic bulbs, lemon wedges, and small bowls of melted butter on a wooden cutting board. The presentation is hearty and abundant, with the dark skillet contrasting against the vibrant colors of the seafood and the warm tones of the wooden serving board."
+  },
+  {
+    "id": 42,
+    "name": "Roasted Red Pepper Hummus",
+    "cuisine": "Middle Eastern",
+    "servings": 6,
+    "prep_time": "15 mins",
+    "cook_time": "0 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "1 can chickpeas",
+      "1 roasted red pepper",
+      "2 tablespoons tahini",
+      "1 clove garlic",
+      "Juice of 1 lemon",
+      "Salt and olive oil"
+    ],
+    "directions": [
+      "Blend all ingredients until smooth.",
+      "Drizzle with olive oil and serve with pita or veggies."
+    ],
+    "image_description": "This Roasted Red Pepper Hummus is presented in a rustic dark bowl, showcasing a vibrant swirl of creamy beige hummus topped with a pool of golden olive oil. The dish is garnished with a decorative ring of sliced red bell pepper, whole chickpeas, a dusting of coarse salt and black pepper, and a long, glossy roasted red chili pepper. Surrounding the main bowl are fresh ingredients including a bowl of colorful bell pepper strips, whole garlic bulbs, and pita bread, suggesting a complete meal setting."
+  },
+  {
+    "id": 43,
+    "name": "Garlic Naan",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "8 mins",
+    "total_time": "28 mins",
+    "ingredients": [
+      "2 cups all-purpose flour",
+      "1/2 cup yogurt",
+      "1/2 cup warm water",
+      "2 tablespoons oil",
+      "1 teaspoon yeast",
+      "Garlic, minced",
+      "Salt"
+    ],
+    "directions": [
+      "Mix ingredients to form dough; knead until smooth.",
+      "Let rise 1 hour; divide and roll into rounds.",
+      "Cook on hot skillet 2-3 minutes per side.",
+      "Brush with garlic butter and serve."
+    ],
+    "image_description": "This image displays a serving of garlic naan, featuring several pieces of flatbread with characteristic golden-brown charred spots from tandoor cooking. The naan is generously topped with whole, roasted garlic cloves and sprinkled with green herbs, likely cilantro or parsley. The dish is plated on a rustic ceramic plate, accompanied by a small bowl of additional garlic cloves in a light sauce, with a fork and knife placed on either side."
+  },
+  {
+    "id": 44,
+    "name": "Butter Chicken",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "500g chicken, cubed",
+      "2 tablespoons butter",
+      "1 onion, chopped",
+      "2 cloves garlic, minced",
+      "1 teaspoon garam masala",
+      "1 can tomato sauce",
+      "1/2 cup cream",
+      "Salt to taste"
+    ],
+    "directions": [
+      "Sauté onion and garlic in butter.",
+      "Add chicken and cook until sealed.",
+      "Stir in tomato sauce and garam masala; simmer 15 minutes.",
+      "Stir in cream; season and serve with rice or naan."
+    ],
+    "image_description": "This image displays a vibrant, richly colored dish of cubed meat, likely chicken, simmered in a thick, glossy orange-red sauce. The dish is generously garnished with fresh green herbs, including what appear to be basil leaves and chives, along with visible slices of white onion and small green peas. It is served in a wide, shallow blue bowl, presented as a single, hearty portion with a rustic and appetizing appearance."
+  },
+  {
+    "id": 45,
+    "name": "Coconut Curry Lentil Soup",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "1 cup red lentils",
+      "1 onion, chopped",
+      "2 cloves garlic, minced",
+      "1 tablespoon curry powder",
+      "1 can coconut milk",
+      "2 cups vegetable broth",
+      "Salt to taste"
+    ],
+    "directions": [
+      "Sauté onion and garlic; add curry powder.",
+      "Add lentils, coconut milk, and broth; simmer 25 minutes.",
+      "Season and serve hot."
+    ],
+    "image_description": "This image displays a steaming bowl of coconut curry lentil soup, featuring whole brown lentils suspended in a rich, golden-orange broth. The dish is garnished with a swirl of white cream, dried red chilies, and slices of fresh onion, highlighting its complex preparation. It is presented in a rustic brown bowl, surrounded by raw ingredients like turmeric powder, red lentils, and lemons, suggesting a fresh, home-cooked style."
+  },
+  {
+    "id": 46,
+    "name": "Gyro Wrap",
+    "cuisine": "Greek",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "15 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "Gyro meat (lamb or chicken) or substitute with sliced chicken",
+      "Pita breads",
+      "Tomato, onion, cucumber slices",
+      "Tzatziki sauce"
+    ],
+    "directions": [
+      "Cook gyro meat until browned.",
+      "Warm pita; fill with meat and vegetables.",
+      "Top with tzatziki."
+    ],
+    "image_description": "This Gyro Wrap features thinly sliced, grilled meat layered with fresh tomato slices, cucumber rounds, and red onion rings, all nestled within a soft, lightly toasted flatbread. The wrap is generously filled and partially wrapped in brown paper, resting on a rustic wooden board alongside a side of creamy white sauce and fresh tomatoes. The vibrant reds, greens, and purples of the vegetables contrast with the golden-brown bread and rich brown meat, creating an appetizing and hearty presentation."
+  },
+  {
+    "id": 47,
+    "name": "Pollo a la Brasa (Peruvian Roast Chicken)",
+    "cuisine": "Peruvian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "45 mins",
+    "total_time": "1 hour",
+    "ingredients": [
+      "4 chicken thighs",
+      "2 cloves garlic, minced",
+      "1 teaspoon cumin",
+      "1 teaspoon paprika",
+      "Salt and pepper",
+      "Lime wedges"
+    ],
+    "directions": [
+      "Marinate chicken with garlic, cumin, paprika, salt, and pepper.",
+      "Roast at 200°C (400°F) for 40-45 minutes until cooked.",
+      "Serve with lime wedges."
+    ],
+    "image_description": "This image displays a vibrant serving of Pollo a la Brasa, featuring four whole roasted chickens arranged in a large, rustic terracotta dish. The chicken skin is a deep, glossy golden-brown, seasoned with visible flecks of herbs and spices, and garnished with fresh lime wedges and slices. The presentation is enhanced by surrounding elements like whole limes, garlic cloves, and small bowls of coarse salt and red spice, all set against a warm, earthy background."
+  },
+  {
+    "id": 48,
+    "name": "Mango Salsa Chicken",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "20 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "4 chicken breasts",
+      "1 mango, diced",
+      "1 red onion, diced",
+      "Cilantro, chopped",
+      "Lime juice",
+      "Salt"
+    ],
+    "directions": [
+      "Season chicken and sear in a pan.",
+      "Top with mango salsa (mango, onion, cilantro, lime juice).",
+      "Bake 10 minutes to finish cooking."
+    ],
+    "image_description": "This image displays four grilled chicken breasts, each marked with distinct dark grill lines, arranged on a large, light-colored plate. The chicken is topped with a vibrant mango salsa consisting of diced yellow mango, red bell pepper, and chopped red onion, all resting in a light orange sauce. The dish is garnished with fresh cilantro leaves and three lime wedges, with additional cilantro sprigs placed on the dark surface surrounding the plate."
+  },
+  {
+    "id": 49,
+    "name": "Rice Paper Rolls with Peanut Dip",
+    "cuisine": "Vietnamese",
+    "servings": 4,
+    "prep_time": "25 mins",
+    "cook_time": "0 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Rice paper sheets",
+      "Rice noodles",
+      "Shrimp or tofu",
+      "Fresh herbs (mint, basil)",
+      "Carrots, cucumber, lettuce",
+      "Peanut dipping sauce"
+    ],
+    "directions": [
+      "Soak rice papers; fill with noodles, greens, and protein.",
+      "Roll tightly; serve with peanut dip."
+    ],
+    "image_description": "This vibrant dish features translucent rice paper rolls filled with fresh shrimp, green vegetables, and shredded carrots, arranged neatly on a large woven platter. The presentation is enhanced by a central bowl of creamy peanut dip garnished with sesame seeds and fresh mint, surrounded by raw ingredients like cucumber slices, rice noodles, and additional shrimp. The colorful array of greens, oranges, and whites creates an appealing visual contrast, emphasizing the fresh, uncooked nature of the ingredients."
+  },
+  {
+    "id": 50,
+    "name": "Beef Nachos",
+    "cuisine": "Mexican",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "10 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Tortilla chips",
+      "Ground beef",
+      "Cheddar cheese",
+      "Refried beans (optional)",
+      "Salsa, sour cream, jalapenos"
+    ],
+    "directions": [
+      "Cook beef with seasoning.",
+      "Layer chips, beef, and cheese; bake until cheese melts.",
+      "Top with beans, salsa, sour cream, and jalapenos."
+    ],
+    "image_description": "This large, circular platter of beef nachos features a generous base of tortilla chips arranged in a sunburst pattern, topped with distinct sections of melted cheddar cheese, seasoned ground beef, pinto beans, sliced cherry tomatoes, and fresh jalapeño rings. A central dollop of sour cream garnished with chopped cilantro adds a creamy contrast to the warm, savory toppings. The dish is surrounded by an array of condiments including multiple varieties of salsa, shredded cheese, and fresh jalapeños, presented on a rustic wooden table alongside a halved avocado and a handwritten recipe card."
+  },
+  {
+    "id": 51,
+    "name": "Herbed Chicken Skewers",
+    "cuisine": "Mediterranean",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "12 mins",
+    "total_time": "32 mins",
+    "ingredients": [
+      "4 chicken thighs, cubed",
+      "Olive oil",
+      "Herbs (rosemary, thyme)",
+      "Lemon wedges",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Thread chicken onto skewers after marinating briefly.",
+      "Grill until cooked through, basting with oil and herbs.",
+      "Serve with lemon wedges."
+    ],
+    "image_description": "The image displays three metal skewers of cubed chicken, each piece showing distinct grill marks and a golden-brown sear. The chicken is seasoned with visible flecks of black pepper and fresh green rosemary sprigs, which are also scattered across the rustic ceramic plate. The dish is garnished with two lemon wedges and a small bowl of coarse sea salt and peppercorns, with a light sheen of oil pooling on the plate."
+  },
+  {
+    "id": 52,
+    "name": "Coconut Shrimp Curry",
+    "cuisine": "Caribbean",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "20 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "Shrimp",
+      "Coconut milk",
+      "Curry powder",
+      "Onion, garlic",
+      "Bell pepper",
+      "Salt"
+    ],
+    "directions": [
+      "Sauté onion and garlic; add curry powder.",
+      "Add coconut milk and vegetables; simmer 10 minutes.",
+      "Add shrimp; cook until pink and serve."
+    ],
+    "image_description": "This image displays a vibrant, top-down view of a shrimp curry served in a large, black skillet, suggesting a hearty, shared portion size. The dish features numerous plump, pink shrimp arranged in a thick, yellow-orange coconut-based sauce, interspersed with slices of red and green bell peppers, green chilies, and rings of white onion. The presentation is rustic and abundant, with the ingredients densely packed in the pan, highlighting the rich colors of the seafood and vegetables against the creamy curry base."
+  },
+  {
+    "id": 53,
+    "name": "Herbed Mushroom Risotto",
+    "cuisine": "Italian",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "25 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "1 cup arborio rice",
+      "Mushrooms, sliced",
+      "1 small onion, chopped",
+      "1/2 cup white wine",
+      "1/2 cup parmesan",
+      "Broth"
+    ],
+    "directions": [
+      "Sauté onion and mushrooms; add rice and toast.",
+      "Deglaze with wine; add broth gradually until creamy."
+    ],
+    "image_description": "This Herbed Mushroom Risotto is presented in a rustic, wide-rimmed bowl, showcasing a creamy base of Arborio rice topped with sliced cremini mushrooms and fresh green herbs. The dish is surrounded by its key ingredients, including whole and sliced mushrooms, a wedge of hard cheese, a bowl of grated Parmesan, and small dishes containing dried herbs and olive oil, suggesting a focus on fresh, high-quality components. The overall presentation is earthy and inviting, with a color palette dominated by the creamy white of the risotto, the brown of the mushrooms, and the vibrant green of the herbs."
+  },
+  {
+    "id": 54,
+    "name": "Lemon Ricotta Pancakes",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "1 cup flour",
+      "1/2 cup ricotta",
+      "1 egg",
+      "1/2 cup milk",
+      "Zest of lemon",
+      "Butter for cooking"
+    ],
+    "directions": [
+      "Mix all ingredients into a smooth batter.",
+      "Cook on a hot skillet until bubbles form; flip and cook through."
+    ],
+    "image_description": "This image displays a deconstructed presentation of Lemon Ricotta Pancakes on a large, round metal tray. The central element is a single, golden-brown pancake dusted with powdered sugar and topped with a raw egg yolk, surrounded by its raw ingredients: mounds of white flour, a halved lemon, cubes of butter, and lemon zest. Several small bowls contain additional components, including two with yellow zest, one with a liquid, and one with a white substance, likely ricotta or cream, arranged in a circular, artistic layout."
+  },
+  {
+    "id": 55,
+    "name": "Egg Fried Rice",
+    "cuisine": "Chinese",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "8 mins",
+    "total_time": "18 mins",
+    "ingredients": [
+      "Cooked rice",
+      "Eggs",
+      "Green onions",
+      "Soy sauce",
+      "Peas and carrots"
+    ],
+    "directions": [
+      "Scramble eggs in a wok; set aside.",
+      "Stir-fry vegetables, add rice, then eggs.",
+      "Season with soy sauce and scallions."
+    ],
+    "image_description": "This image displays a large, generous portion of egg fried rice served in a dark, rustic skillet. The dish features fluffy white rice mixed with vibrant green peas, diced orange carrots, and golden-brown cubes of what appears to be tofu or chicken. It is topped with five sunny-side-up eggs, their bright yellow yolks contrasting with the white rice, and garnished with black sesame seeds and chopped green onions. The presentation is enhanced by two small bowls of dark sauce and fresh scallions placed around the skillet on a textured grey surface."
+  },
+  {
+    "id": 56,
+    "name": "Okonomiyaki (Japanese Pancake)",
+    "cuisine": "Japanese",
+    "servings": 2,
+    "prep_time": "20 mins",
+    "cook_time": "15 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "Cabbage, shredded",
+      "Flour, water, egg batter",
+      "Thinly sliced pork or shrimp",
+      "Okonomiyaki sauce",
+      "Mayonnaise"
+    ],
+    "directions": [
+      "Mix batter with cabbage.",
+      "Cook on a griddle; top with meat and flip.",
+      "Brush with sauce and drizzle with mayo."
+    ],
+    "image_description": "This image displays a large, round Okonomiyaki served on a rustic ceramic plate, topped with a generous layer of shredded cabbage, slices of cooked pork belly, and two whole shrimp. The pancake is drizzled with a crisscross pattern of white mayonnaise and dark brown okonomiyaki sauce, and dusted with a fine layer of greenish-brown furikake seasoning. It is presented on a wooden table alongside small bowls containing additional sauce, a dollop of mayonnaise, and a side of green seasoning, with chopsticks resting nearby."
+  },
+  {
+    "id": 57,
+    "name": "Herb-Ceta Pasta with Lemon",
+    "cuisine": "Italian",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "12 mins",
+    "total_time": "22 mins",
+    "ingredients": [
+      "Pasta of choice",
+      "Lemon zest and juice",
+      "Fresh herbs (parsley, basil)",
+      "Olive oil",
+      "Parmesan"
+    ],
+    "directions": [
+      "Cook pasta; reserve some pasta water.",
+      "Toss with lemon zest, juice, herbs, and olive oil.",
+      "Add a splash of pasta water; finish with parmesan."
+    ],
+    "image_description": "This image displays a generous portion of penne pasta tossed with a vibrant green herb sauce, likely pesto, and garnished with fresh basil leaves and bright yellow lemon wedges. The dish is served in a rustic, light-colored ceramic bowl, with a light dusting of grated cheese visible on top. The surrounding table setting includes a whole lemon, a small bowl of the green herb mixture, a dish of grated cheese, and wooden grinders, suggesting a fresh, homemade preparation."
+  },
+  {
+    "id": 58,
+    "name": "Coconut Rice with Beans",
+    "cuisine": "Caribbean",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "20 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "Cooked rice",
+      "Coconut milk",
+      "Black beans",
+      "Garlic powder",
+      "Cilantro"
+    ],
+    "directions": [
+      "Simmer coconut milk with garlic powder; stir in beans and cilantro.",
+      "Serve over rice."
+    ],
+    "image_description": "This image displays a vibrant and colorful \"Coconut Rice with Beans\" dish, presented in a large, central bowl. The meal features a creamy, white coconut rice base mixed with an assortment of beans, including black beans, kidney beans, and possibly chickpeas, along with diced green and red vegetables. Surrounding the main bowl are various ingredients and spices, such as bowls of white rice, black beans, and mixed beans, alongside small dishes containing turmeric, chili powder, and salt, suggesting a rich and complex flavor profile. The overall presentation is rustic and abundant, with wooden spoons and fresh cilantro leaves adding to the earthy, wholesome aesthetic."
+  },
+  {
+    "id": 59,
+    "name": "Baked Cod with Tomato and Olive",
+    "cuisine": "Mediterranean",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Cod fillets",
+      "Tomatoes, chopped",
+      "Olives, sliced",
+      "Garlic, minced",
+      "Olive oil",
+      "Parsley"
+    ],
+    "directions": [
+      "Place cod in baking dish; top with tomatoes, olives, and garlic.",
+      "Drizzle with olive oil; bake at 200°C (400°F) for 12-15 minutes.",
+      "Garnish with parsley."
+    ],
+    "image_description": "This dish features a central portion of baked cod, topped with a mixture of finely chopped tomatoes, capers, and herbs. The fish is surrounded by a vibrant array of roasted cherry tomatoes, whole black and green olives, and halved garlic cloves, all nestled in a light, golden olive oil sauce. The presentation on a rustic ceramic plate highlights the dish's fresh, Mediterranean ingredients, with a garnish of fresh parsley adding a pop of green. The overall color palette is rich and inviting, with the reds of the tomatoes and the dark hues of the olives contrasting beautifully against the white of the cod."
+  },
+  {
+    "id": 60,
+    "name": "Seared Tuna Niçoise",
+    "cuisine": "French",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "10 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Tuna steak",
+      "Olives",
+      "Green beans",
+      "Potatoes, boiled",
+      "Eggs, hard-boiled",
+      "Lemon vinaigrette"
+    ],
+    "directions": [
+      "Sear tuna to desired doneness.",
+      "Boil beans and potatoes; assemble with eggs and olives.",
+      "Dress with lemon vinaigrette."
+    ],
+    "image_description": "This Seared Tuna Niçoise features a thick, grilled tuna steak with distinct char marks, served alongside slices of rare, pink tuna. The dish is plated with vibrant green beans, halved hard-boiled eggs, small roasted potatoes, and a mix of green and black olives, garnished with lemon wedges and fresh herbs. The presentation is colorful and abundant, with the ingredients arranged neatly on a large plate, accompanied by small bowls of extra olives on the side."
+  },
+  {
+    "id": 61,
+    "name": "Harissa Chickpea Bowl",
+    "cuisine": "Moroccan",
+    "servings": 3,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "Chickpeas",
+      "Quinoa or rice",
+      "Harissa paste",
+      "Lemon yogurt sauce",
+      "Cucumber, tomato, herbs"
+    ],
+    "directions": [
+      "Roast chickpeas with harissa 15-20 minutes.",
+      "Serve over quinoa with fresh vegetables and lemon yogurt sauce."
+    ],
+    "image_description": "This vibrant Harissa Chickpea Bowl features a generous portion of cooked chickpeas, some glazed in a rich red harissa sauce, served alongside fluffy couscous, fresh tomato wedges, and crisp cucumber slices. The dish is artfully plated in a decorative bowl, with a dollop of white yogurt sauce dusted with paprika and garnished with chopped herbs. Surrounding the main bowl are small dishes containing additional spices and condiments, enhancing the visual appeal and suggesting a customizable dining experience."
+  },
+  {
+    "id": 62,
+    "name": "Salmon with Dill and Mustard Glaze",
+    "cuisine": "Nordic",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "12 mins",
+    "total_time": "22 mins",
+    "ingredients": [
+      "Salmon fillets",
+      "Dijon mustard",
+      "Dill, chopped",
+      "Honey",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Mix glaze with mustard, dill, and honey.",
+      "Brush on salmon; bake or pan-sear until flaky."
+    ],
+    "image_description": "The image displays two generous portions of salmon fillets, cooked with visible grill marks and topped with a glossy glaze containing fresh dill sprigs and small yellow mustard seeds. The vibrant orange-pink flesh of the salmon contrasts with the dark green herbs and the dark, rustic serving tray, which is also garnished with coarse sea salt crystals and pools of golden oil. In the background, small bowls hold additional ingredients like coarse salt, dried herbs, and oil, suggesting a freshly prepared, gourmet presentation."
+  },
+  {
+    "id": 63,
+    "name": "Butter Lettuce Salad with Avocado",
+    "cuisine": "American",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "0 mins",
+    "total_time": "10 mins",
+    "ingredients": [
+      "Butter lettuce",
+      "Avocado slices",
+      "Cherry tomatoes",
+      "Lemon vinaigrette"
+    ],
+    "directions": [
+      "Toss greens with avocado and tomatoes.",
+      "Drizzle with vinaigrette and serve."
+    ],
+    "image_description": "This vibrant salad features crisp, light-green butter lettuce leaves as a base, generously topped with fresh, pale-green avocado slices and bright red halved cherry tomatoes. The dish is presented in a rustic, wide-rimmed bowl, with a hand pouring a golden olive oil dressing from a small white pitcher, highlighting the fresh, uncooked ingredients. The overall presentation is colorful and abundant, suggesting a large, hearty portion, with additional avocado halves and fresh greens artfully arranged on the surrounding surface."
+  },
+  {
+    "id": 64,
+    "name": "Eggplant Caponata",
+    "cuisine": "Italian",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "25 mins",
+    "total_time": "45 mins",
+    "ingredients": [
+      "Eggplant, diced",
+      "Celery, chopped",
+      "Tomatoes, chopped",
+      "Olives, chopped",
+      "Capers",
+      "Vinegar and sugar"
+    ],
+    "directions": [
+      "Sauté eggplant until soft.",
+      "Add vegetables and simmer with vinegar and sugar until thick.",
+      "Serve warm or at room temperature."
+    ],
+    "image_description": "This image displays a hearty portion of Eggplant Caponata, a classic Sicilian stew, served in a rustic ceramic bowl. The dish features a colorful medley of ingredients, including glossy, dark purple chunks of cooked eggplant, bright red diced tomatoes, and pale green pieces of celery. It is generously studded with whole and sliced green olives, all coated in a rich, glistening sauce. The presentation is enhanced by a wooden serving spoon and fresh garnishes of parsley and halved cherry tomatoes placed on the dark, textured surface surrounding the bowl."
+  },
+  {
+    "id": 65,
+    "name": "Avocado Toast with Poached Egg",
+    "cuisine": "American",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "5 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "Bread slices",
+      "Ripe avocado",
+      "Eggs",
+      "Lemon juice",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Toast bread; mash avocado with lemon, salt, and pepper.",
+      "Poach eggs; place on toast and serve."
+    ],
+    "image_description": "The image displays a serving of avocado toast on a light-colored plate, featuring two slices of toasted bread topped with mashed avocado and two poached eggs with runny yolks. The dish is garnished with fresh herbs, red pepper flakes, and black peppercorns, accompanied by lemon wedges on the side. Surrounding the main plate are additional ingredients including a whole avocado, a halved avocado, a small bowl of olive oil, and a poached egg in a separate dish, all arranged on a neutral-toned surface."
+  },
+  {
+    "id": 66,
+    "name": "Herbed Tomato Soup",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "25 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "Tomatoes, chopped",
+      "Onion",
+      "Garlic",
+      "Herbs (basil, thyme)",
+      "Vegetable broth",
+      "Cream or milk"
+    ],
+    "directions": [
+      "Sauté onion and garlic; add tomatoes and broth.",
+      "Simmer 20 minutes; blend until smooth.",
+      "Stir in cream and herbs; season and serve."
+    ],
+    "image_description": "This image displays a vibrant bowl of herbed tomato soup, garnished with fresh basil leaves, sliced cherry tomatoes, and a swirl of cream. The presentation is enhanced by surrounding ingredients including whole tomatoes on the vine, fresh herbs like thyme, garlic cloves, and a whole onion, suggesting a rustic, homemade cooking style. The rich red color of the soup contrasts beautifully with the green herbs and white cream, creating an appetizing visual appeal."
+  },
+  {
+    "id": 67,
+    "name": "Pesto Gnocchi with Cherry Tomatoes",
+    "cuisine": "Italian",
+    "servings": 3,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Gnocchi",
+      "Pesto",
+      "Cherry tomatoes",
+      "Parmesan"
+    ],
+    "directions": [
+      "Boil gnocchi until floating; drain.",
+      "Toss with pesto and halved tomatoes; top with parmesan."
+    ],
+    "image_description": "This dish features tender, pillowy gnocchi tossed in a vibrant green basil pesto, creating a rich, textured coating. It is generously topped with halved and whole cherry tomatoes, which add bright red and orange accents, and a light dusting of grated white cheese. The meal is presented as a large, hearty portion on a rustic, speckled ceramic plate, garnished with fresh basil leaves."
+  },
+  {
+    "id": 68,
+    "name": "Paneer Butter Fry",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Paneer cubes",
+      "Butter",
+      "Onion",
+      "Tomato paste",
+      "Cream",
+      "Spices"
+    ],
+    "directions": [
+      "Sauté onion in butter; add paneer and brown.",
+      "Add tomato paste and spices; simmer with a splash of cream."
+    ],
+    "image_description": "This image displays a hearty portion of Paneer Butter Fry served in a rustic, dark bowl. The dish features golden-brown, cubed paneer with charred edges, mixed with vibrant red tomato pieces and translucent slices of red onion in a rich, reddish-orange buttery sauce. A dollop of white cream, likely yogurt or cream, sits in the center, garnished with black peppercorns and chopped green herbs, creating a striking color contrast against the warm tones of the main dish."
+  },
+  {
+    "id": 69,
+    "name": "Lemon Garlic Roasted Brussels Sprouts",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "25 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "Brussels sprouts",
+      "Olive oil",
+      "Garlic",
+      "Lemon zest",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Toss sprouts with oil, garlic, salt, and pepper.",
+      "Roast at 200°C (400°F) for 20-25 minutes; finish with lemon zest."
+    ],
+    "image_description": "This dish features halved Brussels sprouts roasted to a golden-brown finish, arranged in a rustic brown bowl alongside bright yellow lemon slices and whole roasted garlic cloves. The sprouts are seasoned with visible coarse salt, black pepper, and small red peppercorns, creating a vibrant contrast of green, yellow, and brown tones. The presentation is abundant and hearty, with ingredients piled high in the bowl and a few scattered garlic cloves and spices on the surrounding surface."
+  },
+  {
+    "id": 70,
+    "name": "Paneer Tarsi with Spinach",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "15 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "Paneer cubes",
+      "Spinach",
+      "Onion",
+      "Tomato",
+      "Garam masala"
+    ],
+    "directions": [
+      "Sauté onion and tomato; add spices.",
+      "Stir in spinach until wilted; add paneer and simmer briefly."
+    ],
+    "image_description": "This image displays a vibrant, top-down view of a prepared dish, likely a spinach and paneer curry, served in a dark, round skillet. The dish features bright green spinach leaves, halved cherry tomatoes, and cubes of white paneer cheese, all mixed together with visible onion rings and spices. Surrounding the main pan are various raw ingredients and spices, including whole onions, garlic, fresh spinach, and bowls of colorful powders like turmeric and red chili, illustrating the components used in the recipe. The presentation is colorful and organized, highlighting the fresh, natural hues of the vegetables and cheese."
+  },
+  {
+    "id": 71,
+    "name": "Rendang Beef",
+    "cuisine": "Indonesian",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "2 hours",
+    "total_time": "2 hours 20 mins",
+    "ingredients": [
+      "Beef chunks",
+      "Coconut milk",
+      "Rendang paste",
+      "Lemongrass",
+      "Galangal",
+      "Bay leaf"
+    ],
+    "directions": [
+      "Simmer beef with coconut milk and rendang paste with aromatics until tender and thickened."
+    ],
+    "image_description": "This image displays a hearty portion of Rendang Beef, featuring large, tender chunks of beef simmered in a rich, dark brown sauce and garnished with fresh green bay leaves. The dish is presented in a rustic, dark ceramic bowl, surrounded by an array of its key aromatic ingredients, including whole star anise, cinnamon sticks, lemongrass stalks, fresh ginger, and shallots. The vibrant colors of the deep brown meat, bright green herbs, and reddish-brown spices create a visually striking and appetizing presentation on a dark wooden surface."
+  },
+  {
+    "id": 72,
+    "name": "Chili Con Carne",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "40 mins",
+    "total_time": "55 mins",
+    "ingredients": [
+      "Ground beef",
+      "Chili powder",
+      "Tomato sauce",
+      "Kidney beans",
+      "Onion, garlic",
+      "Cumin"
+    ],
+    "directions": [
+      "Sauté onion and garlic; add beef and brown.",
+      "Add spices, tomato sauce, and beans; simmer 25-30 minutes."
+    ],
+    "image_description": "This image displays a hearty, single-serving portion of chili con carne in a dark bowl, featuring a rich, reddish-brown stew of ground meat, diced tomatoes, and kidney beans, garnished with a sprig of fresh green basil. The dish is presented on a wooden cutting board surrounded by its raw ingredients, including bowls of kidney beans, ground beef, tomato sauce, and various spices like chili powder and cumin, alongside fresh aromatics like red and green chili peppers, garlic, and sliced onions. The overall composition is a vibrant, top-down flat lay that highlights the deep reds, earthy browns, and bright greens of the components, suggesting a rustic, homemade cooking style."
+  },
+  {
+    "id": 73,
+    "name": "Persian Jeweled Rice",
+    "cuisine": "Persian",
+    "servings": 4,
+    "prep_time": "30 mins",
+    "cook_time": "25 mins",
+    "total_time": "55 mins",
+    "ingredients": [
+      "Basmati rice",
+      "Saffron",
+      "Barberries",
+      "Almonds",
+      "Raisins",
+      "Butter"
+    ],
+    "directions": [
+      "Cook rice; mix with saffron and jeweled mix of nuts and dried fruits.",
+      "Fluff and serve."
+    ],
+    "image_description": "This image displays a generous portion of Persian Jeweled Rice (Polow-e Jabbeh), presented as a large, domed mound on an ornate, gold-rimmed platter. The dish features long-grain white rice, dyed yellow with saffron, and is lavishly topped with a colorful assortment of whole almonds, slivered almonds, dark raisins, and bright orange and red candied fruits. The vibrant presentation is complemented by surrounding elements, including a bowl of plain saffron rice, a bowl of mixed candied fruits, and a golden serving spoon, all arranged on a rustic wooden table."
+  },
+  {
+    "id": 74,
+    "name": "Moroccan Lentil Soup (Harira)",
+    "cuisine": "Moroccan",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "30 mins",
+    "total_time": "45 mins",
+    "ingredients": [
+      "Lentils",
+      "Tomato paste",
+      "Chickpeas",
+      "Coriander",
+      "Cumin",
+      "Lemon juice"
+    ],
+    "directions": [
+      "Sauté onions, garlic; add tomato paste and spices.",
+      "Add lentils and chickpeas with water; simmer until tender.",
+      "Finish with lemon juice and herbs."
+    ],
+    "image_description": "This image displays a rustic, top-down view of a hearty Moroccan lentil soup (Harira) served in a large, dark cast-iron pot, suggesting a communal or family-style portion. The soup is richly textured with visible ingredients including brown and yellow split lentils, sliced red tomatoes, and rings of white onion, all simmering in a deep, reddish-orange broth. The presentation is enhanced by a garnish of fresh green cilantro in the center, surrounded by an artistic arrangement of raw ingredients like a whole onion, a fresh tomato, lemon wedges, and small bowls of spices such as cumin and turmeric, highlighting the dish's complex flavor profile."
+  },
+  {
+    "id": 75,
+    "name": "Thai Red Curry with Chicken",
+    "cuisine": "Thai",
+    "servings": 3,
+    "prep_time": "15 mins",
+    "cook_time": "20 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "Red curry paste",
+      "Coconut milk",
+      "Chicken pieces",
+      "Bell peppers",
+      "Basil",
+      "Fish sauce"
+    ],
+    "directions": [
+      "Sauté curry paste in oil; add chicken to sear.",
+      "Pour in coconut milk; add vegetables and simmer until cooked.",
+      "Finish with basil and fish sauce."
+    ],
+    "image_description": "This Thai Red Curry with Chicken is served in a rustic ceramic bowl, featuring bite-sized pieces of grilled chicken with visible char marks, nestled in a vibrant, rich red curry sauce. The dish is generously topped with fresh green bell pepper slices, red chili peppers, whole green peas, and fresh basil leaves, creating a colorful and appetizing presentation. A small side dish of mixed spices and herbs is placed nearby, enhancing the overall visual appeal and suggesting a complex flavor profile."
+  },
+  {
+    "id": 76,
+    "name": "Pasta Arrabbiata",
+    "cuisine": "Italian",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Pasta",
+      "Tomato sauce",
+      "Garlic, chili flakes",
+      "Olive oil",
+      "Parsley"
+    ],
+    "directions": [
+      "Cook pasta until al dente.",
+      "Sauté garlic and chili in olive oil; add tomato sauce.",
+      "Toss with pasta and garnish with parsley."
+    ],
+    "image_description": "This image displays a generous portion of penne pasta tossed in a vibrant, glossy red tomato sauce, characteristic of the Arrabbiata style. The dish is visibly seasoned with several whole dried red chili peppers, fresh green parsley leaves, and halved cherry tomatoes, all served in a rustic, dark ceramic bowl. The presentation is enhanced by a garnish of fresh parsley in the center, with whole garlic bulbs, loose peppercorns, and a small bowl of red spice flakes arranged on the surrounding wooden surface."
+  },
+  {
+    "id": 77,
+    "name": "Cranberry Walnut Salad",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "0 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "Mixed greens",
+      "Cranberries",
+      "Walnuts",
+      "Feta or goat cheese",
+      "Balsamic vinaigrette"
+    ],
+    "directions": [
+      "Toss greens with cranberries, walnuts, and cheese.",
+      "Drizzle with vinaigrette."
+    ],
+    "image_description": "This Cranberry Walnut Salad is served in a large, rustic ceramic bowl, featuring a vibrant mix of fresh green lettuce leaves, bright red cranberries, and halved walnuts. The dish is garnished with crumbled white cheese, possibly feta, and drizzled with a dark balsamic vinaigrette. The presentation is enhanced by a side of dressing in a small bowl and a wooden spoon, set against a dark, textured background that highlights the salad's fresh colors."
+  },
+  {
+    "id": 78,
+    "name": "Corn Chowder",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "Corn kernels",
+      "Potatoes",
+      "Onion",
+      "Milk or cream",
+      "Butter",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Sauté onion in butter; add potatoes and corn.",
+      "Add milk and simmer until thickened; season."
+    ],
+    "image_description": "This image displays a rustic, illustrated diagram of a corn chowder recipe, featuring a central bowl of creamy, pale-yellow soup topped with diced yellow corn and chopped green chives. Surrounding the bowl are labeled ingredients including whole potatoes, corn on the cob, an onion, a salt shaker, and small dishes of salt and butter, presented in a vintage, hand-drawn style. The overall composition uses a warm, earthy color palette of yellows, browns, and creams, with a single serving portion depicted in the central bowl."
+  },
+  {
+    "id": 79,
+    "name": "Eggplant Yakitori Skewers",
+    "cuisine": "Japanese",
+    "servings": 4,
+    "prep_time": "25 mins",
+    "cook_time": "12 mins",
+    "total_time": "37 mins",
+    "ingredients": [
+      "Eggplant sticks",
+      "Soy glaze: soy sauce, sugar, mirin",
+      "Sesame seeds"
+    ],
+    "directions": [
+      "Skewer eggplant chunks; brush with glaze.",
+      "Grill until tender; garnish with sesame seeds."
+    ],
+    "image_description": "The image displays several skewers of thick, circular eggplant slices, each piece coated in a glossy, dark soy-based glaze and sprinkled with toasted white sesame seeds. The eggplant has a deep purple skin and a pale, cooked interior, indicating a grilled or roasted preparation. The skewers are arranged on a rustic ceramic plate, with a small bowl of dipping sauce and additional sesame seeds visible in the background, suggesting a shared appetizer or main course portion."
+  },
+  {
+    "id": 80,
+    "name": "Chana Masala",
+    "cuisine": "Indian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "Chickpeas",
+      "Onion",
+      "Tomatoes",
+      "Garlic",
+      "Garam masala",
+      "Cumin",
+      "Coriander"
+    ],
+    "directions": [
+      "Sauté onion and garlic; add spices.",
+      "Add tomatoes and chickpeas; simmer 15-20 minutes."
+    ],
+    "image_description": "This image displays a vibrant, top-down view of Chana Masala, a North Indian chickpea curry, served in a large, rustic brown bowl. The dish features plump, golden chickpeas simmered in a rich, red-orange tomato-based sauce, garnished with fresh cilantro, sliced red onions, and tomato wedges. The presentation is enhanced by a surrounding array of raw ingredients and spices, including whole tomatoes, star anise, cinnamon sticks, red chili powder, turmeric, and coriander seeds, arranged on a textured grey surface to highlight the dish's complex flavor profile."
+  },
+  {
+    "id": 81,
+    "name": "Buttermilk Pancakes",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Flour",
+      "Buttermilk",
+      "Egg",
+      "Baking powder",
+      "Sugar"
+    ],
+    "directions": [
+      "Mix dry ingredients; whisk in wet ingredients until smooth.",
+      "Cook on a hot skillet until bubbles form; flip and cook through."
+    ],
+    "image_description": "The image displays a stack of golden-brown buttermilk pancakes served in a large, dark skillet. Each pancake is topped with a sunny-side-up egg, creating a striking contrast of yellow yolks against the browned batter. The presentation is rustic and abundant, surrounded by ingredients like eggs, sugar, and syrup, suggesting a hearty, homemade breakfast. The warm lighting enhances the rich, inviting colors of the dish."
+  },
+  {
+    "id": 82,
+    "name": "Mango Lassi",
+    "cuisine": "Indian",
+    "servings": 2,
+    "prep_time": "5 mins",
+    "cook_time": "0 mins",
+    "total_time": "5 mins",
+    "ingredients": [
+      "Mango pulp",
+      "Plain yogurt",
+      "Sugar",
+      "Cardamom (optional)"
+    ],
+    "directions": [
+      "Blend all ingredients until smooth.",
+      "Chill and serve."
+    ],
+    "image_description": "This image displays a vibrant Mango Lassi, a traditional Indian yogurt-based drink, served in a clear glass that highlights its creamy white base topped with a layer of bright yellow mango puree. The presentation is rustic and abundant, featuring a whole mango and a cross-hatched, diced half-mango alongside the glass, surrounded by key ingredients like whole cardamom pods, sugar cubes, and bowls of sugar and turmeric. The dish is set on a burlap mat over a dark wooden table, creating a warm, earthy color palette that contrasts with the bright yellow and white of the lassi."
+  },
+  {
+    "id": 83,
+    "name": "Pesto Pasta with Sun-Dried Tomatoes",
+    "cuisine": "Italian",
+    "servings": 3,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Pasta",
+      "Pesto",
+      "Sun-dried tomatoes",
+      "Parmesan"
+    ],
+    "directions": [
+      "Cook pasta; drain.",
+      "Toss with pesto and sun-dried tomatoes; top with parmesan."
+    ],
+    "image_description": "This vibrant dish features wide, flat pasta ribbons, including both traditional yellow and blue-hued varieties, tossed with a bright green pesto sauce and garnished with numerous wrinkled, deep-red sun-dried tomatoes. The presentation is rustic and abundant, with a wooden serving spoon resting on the plate, surrounded by fresh ingredients like whole tomatoes on the vine, basil leaves, wedges of Swiss cheese, and small bowls of grated cheese and spices. The overall color palette is a striking contrast of greens, reds, and yellows, suggesting a fresh, herbaceous preparation."
+  },
+  {
+    "id": 84,
+    "name": "Salisbury Steak with Mushroom Gravy",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "Ground beef",
+      "Mushrooms",
+      "Onion",
+      "Beef broth",
+      "Flour",
+      "Butter"
+    ],
+    "directions": [
+      "Form patties and brown in a pan; set aside.",
+      "Make gravy with mushrooms, onion, flour, and broth; return patties to pan and simmer."
+    ],
+    "image_description": "This Salisbury Steak is presented as a thick, round patty with a well-browned, seared crust, sitting in a rich, glossy brown mushroom gravy. The dish is generously topped with sliced mushrooms and garnished with chopped green herbs. Surrounding the main patty are whole cremini mushrooms, a spiral of raw white onion, a small mound of pearl couscous, a pat of butter, and sprigs of rosemary, all arranged on a dark plate."
+  },
+  {
+    "id": 85,
+    "name": "Simple Garlic Herb Salmon",
+    "cuisine": "American",
+    "servings": 2,
+    "prep_time": "5 mins",
+    "cook_time": "10 mins",
+    "total_time": "15 mins",
+    "ingredients": [
+      "Salmon fillets",
+      "Garlic, minced",
+      "Herbs (dill or parsley)",
+      "Lemon juice",
+      "Olive oil"
+    ],
+    "directions": [
+      "Season salmon; sear in a pan with garlic and herbs.",
+      "Finish with lemon juice and serve."
+    ],
+    "image_description": "This image displays two generous portions of pan-seared salmon fillets, characterized by their vibrant orange-pink flesh and seared skin. The fish is garnished with fresh dill sprigs, whole peppercorns, and numerous cloves of garlic, all resting in a shallow pool of golden oil within a dark, rustic skillet. A halved lemon and whole garlic bulbs are arranged around the fillets, while small bowls of coarse salt, peppercorns, and olive oil are visible in the background, suggesting a fresh, herb-forward preparation."
+  },
+  {
+    "id": 86,
+    "name": "Gnocchi with Sage Butter",
+    "cuisine": "Italian",
+    "servings": 2,
+    "prep_time": "10 mins",
+    "cook_time": "10 mins",
+    "total_time": "20 mins",
+    "ingredients": [
+      "Store-bought gnocchi",
+      "Butter",
+      "Fresh sage leaves",
+      "Parmesan"
+    ],
+    "directions": [
+      "Cook gnocchi until floating.",
+      "Brown butter with sage; toss with gnocchi and parmesan."
+    ],
+    "image_description": "This image displays a rustic bowl of gnocchi, likely potato-based, coated in a light, golden-brown sauce and garnished with fresh sage leaves. The dish is presented with a dusting of grated cheese, possibly Parmesan, and is surrounded by its key ingredients: a small bowl of melted sage butter, a wedge of hard cheese, and scattered sage leaves. The overall presentation is simple and elegant, with a focus on the natural colors of the ingredients, set against a neutral, textured background."
+  },
+  {
+    "id": 87,
+    "name": "Shredded Beef Tostadas",
+    "cuisine": "Mexican",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "2 hours",
+    "total_time": "2 hours 20 mins",
+    "ingredients": [
+      "Beef chuck, slow-cooked and shredded",
+      "Tostada shells",
+      "Lettuce, tomato, cheese",
+      "Sour cream",
+      "Salsa"
+    ],
+    "directions": [
+      "Slow-cook beef with spices until tender; shred.",
+      "Top tostadas with beef and toppings."
+    ],
+    "image_description": "This image displays a vibrant, rustic plating of Shredded Beef Tostadas, featuring four large, golden-brown corn tortillas arranged on a dark slate plate. Two tostadas are topped with tender, dark-brown shredded beef, garnished with a dollop of white sour cream and fresh green cilantro. The other two tostadas are filled with a fresh pico de gallo-style salsa, consisting of diced red tomatoes, green lettuce, and white onion. The dish is surrounded by various accompaniments, including small bowls of red salsa, shredded yellow cheese, and white cream, along with fresh lime wedges, green chili peppers, and whole tomatoes, all set against a textured wooden and burlap background."
+  },
+  {
+    "id": 88,
+    "name": "Chili Lime Grilled Corn",
+    "cuisine": "Mexican",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Corn on the cob",
+      "Butter",
+      "Chili powder",
+      "Lime juice",
+      "Salt"
+    ],
+    "directions": [
+      "Grill corn until charred; brush with butter.",
+      "Sprinkle chili powder and drizzle lime juice; season."
+    ],
+    "image_description": "This image displays four ears of grilled corn on the cob, arranged diagonally on a dark slate platter. The corn kernels show distinct char marks from grilling and are topped with slices of fresh lime, red chili pepper rings, and what appears to be crumbled cheese or nuts. The dish is surrounded by its key ingredients, including a bowl of red chili powder, fresh green chilies, halved limes, and a small bowl of green salsa, all set against a rustic wooden background."
+  },
+  {
+    "id": 89,
+    "name": "Herbed Rice with Peas",
+    "cuisine": "Indian/Global",
+    "servings": 4,
+    "prep_time": "10 mins",
+    "cook_time": "15 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Basmati rice",
+      "Frozen peas",
+      "Spinach or cilantro",
+      "Butter or ghee"
+    ],
+    "directions": [
+      "Cook rice with peas; stir in greens and butter."
+    ],
+    "image_description": "This image displays a vibrant, top-down view of a large bowl of herbed rice with peas, showcasing a colorful and appetizing presentation. The dish features fluffy white rice mixed with bright green peas and flecks of fresh herbs, likely cilantro or parsley, creating a visually appealing contrast. Surrounding the main bowl are various ingredients and components, including a small bowl of uncooked rice, a dish of green peas, a pat of butter, a small bowl of oil, and a dish of salt, suggesting a fresh and wholesome preparation. The overall composition is clean and organized, with a focus on the natural colors and textures of the ingredients."
+  },
+  {
+    "id": 90,
+    "name": "Gulai Ayam (Indonesian Curry Chicken)",
+    "cuisine": "Indonesian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "Chicken pieces",
+      "Gulai curry paste",
+      "Coconut milk",
+      "Vegetables (potatoes, carrots)"
+    ],
+    "directions": [
+      "Sauté curry paste; add chicken and coconut milk.",
+      "Simmer with vegetables until cooked."
+    ],
+    "image_description": "This image displays a hearty portion of Gulai Ayam served in a large, rustic copper pot with two handles, resting on a wooden surface. The dish features chunks of chicken in a rich, orange-hued curry sauce, accompanied by visible pieces of potato, sliced carrots, green beans, and whole green peas. The ingredients are generously coated in the thick, glossy gravy, with small flecks of red chili and green herbs visible throughout the mixture."
+  },
+  {
+    "id": 91,
+    "name": "Spicy Peanut Noodles",
+    "cuisine": "Thai/Chinese Fusion",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "10 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "Rice noodles",
+      "Peanut butter",
+      "Soy sauce",
+      "Rice vinegar",
+      "Chili sauce",
+      "Garlic"
+    ],
+    "directions": [
+      "Cook noodles; whisk sauce with peanut butter.",
+      "Toss noodles with sauce and sesame seeds."
+    ],
+    "image_description": "This image displays a large, hearty portion of Spicy Peanut Noodles served in a wide, rustic blue-rimmed bowl. The dish features thick, pale noodles submerged in a rich, reddish-brown broth, topped with a generous mound of crushed peanuts, sliced red chili peppers, chopped green onions, and a sprinkle of white and black sesame seeds. The presentation is enhanced by surrounding the main bowl with its key ingredients, including whole peanuts, fresh chilies, a lime wedge, and small dishes of chili oil and sugar, creating a vibrant and colorful composition."
+  },
+  {
+    "id": 92,
+    "name": "Herbed Quiche",
+    "cuisine": "French",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "40 mins",
+    "total_time": "55 mins",
+    "ingredients": [
+      "Pie crust",
+      "Eggs",
+      "Cream",
+      "Cheese",
+      "Herbs",
+      "Vegetables (optional)"
+    ],
+    "directions": [
+      "Whisk eggs with cream and herbs.",
+      "Fill crust with cheese and vegetables; pour mixture and bake until set."
+    ],
+    "image_description": "This herbed quiche is baked in a golden-brown, fluted crust and topped with a vibrant mix of ingredients including whole eggs with bright orange yolks, sliced mushrooms, orange carrot pieces, and various green herbs. The dish is presented on a scalloped metal pan, cut into eight equal triangular slices, indicating a serving size for multiple people. Surrounding the main dish are its raw components, including a wedge of Swiss cheese, a bowl of ricotta, fresh eggs, garlic, and various herbs and spices, highlighting the fresh, homemade nature of the meal."
+  },
+  {
+    "id": 93,
+    "name": "Baked Ziti",
+    "cuisine": "Italian",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "Pasta",
+      "Tomato sauce",
+      "Ground beef or sausage",
+      "Mozzarella cheese",
+      "Parmesan"
+    ],
+    "directions": [
+      "Cook pasta; mix with sauce and meat.",
+      "Top with cheese and bake until bubbly."
+    ],
+    "image_description": "This image displays a baked ziti casserole, featuring penne pasta layered with a rich red tomato sauce and topped with melted white cheese. The dish is presented in a white, fluted baking dish, surrounded by fresh ingredients including whole and halved cherry tomatoes, a small bowl of tomato sauce, and a sprig of basil. The vibrant reds of the sauce and tomatoes contrast with the creamy white cheese, creating an appetizing visual appeal."
+  },
+  {
+    "id": 94,
+    "name": "Herbed Shrimp and Grits",
+    "cuisine": "American",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "Shrimp",
+      "Grits",
+      "Butter",
+      "Garlic",
+      "Lemon",
+      "Parsley"
+    ],
+    "directions": [
+      "Prepare grits as per package instructions with butter.",
+      "Sauté shrimp with garlic; stir in lemon and parsley.",
+      "Serve shrimp over grits."
+    ],
+    "image_description": "This dish features plump, cooked shrimp with tails on, nestled in a bed of creamy, pale yellow grits. The shrimp are seasoned with visible flecks of black pepper and fresh green herbs, likely parsley or cilantro, and are accompanied by whole roasted garlic cloves. The presentation is rustic and abundant, served in a wide, shallow bowl with a pool of golden oil, and garnished with a side of chopped green herbs and a lemon wedge."
+  },
+  {
+    "id": 95,
+    "name": "Duck Confit (Simple Version)",
+    "cuisine": "French",
+    "servings": 2,
+    "prep_time": "20 mins",
+    "cook_time": "1 hour",
+    "total_time": "1 hour 20 mins",
+    "ingredients": [
+      "Duck legs confit (or duck legs and fat)",
+      "Garlic, thyme",
+      "Salt and pepper"
+    ],
+    "directions": [
+      "Crisp duck skin in a hot skillet; finish in oven until skin is golden and meat is tender."
+    ],
+    "image_description": "This image displays a rustic presentation of Duck Confit, featuring two golden-brown, roasted duck legs served in a dark, shallow pan. The dish is garnished with whole roasted garlic bulbs, sprigs of fresh thyme, and scattered peppercorns, highlighting the key aromatic ingredients. The plating is set on a wooden board, surrounded by small bowls of coarse salt, peppercorns, and a golden liquid, likely rendered duck fat or a sauce, with a vintage fork placed to the side."
+  },
+  {
+    "id": 96,
+    "name": "Lemon Olive Oil Cake",
+    "cuisine": "Mediterranean",
+    "servings": 8,
+    "prep_time": "15 mins",
+    "cook_time": "40 mins",
+    "total_time": "55 mins",
+    "ingredients": [
+      "Flour",
+      "Sugar",
+      "Lemon zest",
+      "Olive oil",
+      "Eggs",
+      "Baking powder",
+      "Milk"
+    ],
+    "directions": [
+      "Mix ingredients; bake in loaf pan until a toothpick comes out clean."
+    ],
+    "image_description": "This image displays a golden-yellow lemon olive oil cake, baked in a rectangular loaf pan with a single slice cut and placed in front. The cake is surrounded by its key ingredients: a whole lemon, lemon wedges, a bowl of olive oil, a small dish of white sugar, and a few eggs. The presentation is clean and illustrative, with a light beige background that highlights the vibrant yellow of the cake and lemons, and the green of scattered olive leaves."
+  },
+  {
+    "id": 97,
+    "name": "Salsa Verde Chicken Tajine",
+    "cuisine": "Moroccan",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "45 mins",
+    "total_time": "1 hour",
+    "ingredients": [
+      "Chicken pieces",
+      "Salsa verde",
+      "Chickpeas",
+      "Potatoes",
+      "Olives"
+    ],
+    "directions": [
+      "Combine ingredients in a tajine or pot; simmer until chicken is cooked and flavors meld."
+    ],
+    "image_description": "This Salsa Verde Chicken Tajine features golden-brown chicken pieces simmered in a vibrant green herb sauce, served in a traditional dark, two-handled clay pot. The dish is generously studded with visible ingredients including green and black olives, yellow potato wedges, sliced red peppers, and chopped fresh herbs. The presentation is rustic and abundant, with the colorful mix of vegetables and chicken filling the shallow vessel, suggesting a hearty, shared portion."
+  },
+  {
+    "id": 98,
+    "name": "Coconut Lime Chicken",
+    "cuisine": "Thai/Caribbean Fusion",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "20 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "Chicken thighs",
+      "Coconut milk",
+      "Lime juice",
+      "Garlic",
+      "Thai curry paste"
+    ],
+    "directions": [
+      "Sauté garlic and curry paste; add chicken and coconut milk.",
+      "Simmer until chicken is cooked; finish with lime juice."
+    ],
+    "image_description": "This vibrant dish features tender chicken pieces simmered in a rich, golden-yellow coconut and lime broth, garnished with fresh lime slices, red chili peppers, and cilantro. The presentation is rustic and abundant, served in a large, dark ceramic bowl surrounded by raw ingredients like garlic, star anise, and dried chilies, suggesting a bold, aromatic flavor profile. The bright green of the limes and herbs contrasts sharply with the warm tones of the sauce and the dark background, making the dish visually striking and appetizing."
+  },
+  {
+    "id": 99,
+    "name": "Spinach and Feta Stuffed Peppers",
+    "cuisine": "Mediterranean",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "25 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "Bell peppers",
+      "Spinach",
+      "Feta cheese",
+      "Rice or quinoa",
+      "Tomato sauce"
+    ],
+    "directions": [
+      "Cook filling with spinach and feta; stuff peppers.",
+      "Bake in sauce until peppers tender."
+    ],
+    "image_description": "This dish features five large bell peppers, in vibrant green and yellow varieties, halved and filled with a mixture of cooked spinach and what appears to be rice or quinoa. Each pepper is topped with a square of feta cheese, some showing light browning, and garnished with fresh basil leaves. The peppers are arranged in a dark skillet, nestled in a rich red tomato sauce, with loose spinach leaves and grains scattered on the surrounding surface."
+  },
+  {
+    "id": 100,
+    "name": "Gado-Gado (Indonesian Peanut Salad)",
+    "cuisine": "Indonesian",
+    "servings": 4,
+    "prep_time": "20 mins",
+    "cook_time": "10 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "Boiled vegetables (beans, cabbage, potato)",
+      "Hard-boiled eggs",
+      "Tofu or tempeh",
+      "Peanut sauce: peanuts, palm sugar, tamarind, lime"
+    ],
+    "directions": [
+      "Arrange vegetables, eggs, and tofu on a plate.",
+      "Drizzle with warm peanut sauce and serve."
+    ],
+    "image_description": "This vibrant Gado-Gado is presented as a large, colorful medley of raw and cooked ingredients arranged in distinct sections on a rustic plate. The dish features a variety of fresh vegetables including shredded carrots, green beans, cabbage, and red bell peppers, alongside cubed tofu, hard-boiled eggs, and mixed nuts like peanuts and cashews. A rich, brown peanut sauce is pooled in the center, ready to be mixed with the surrounding components, creating a visually appealing and texturally diverse meal."
+  },
+  {
+    "id": 101,
+    "name": "Kung Pao Chicken",
+    "cuisine": "Chinese (Szechuan)",
+    "servings": 3,
+    "prep_time": "20 mins",
+    "cook_time": "10 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "500g chicken breast, cubed",
+      "1/2 cup roasted peanuts",
+      "3-4 dried red chilies",
+      "2 cloves garlic, minced",
+      "1 tablespoon ginger, minced",
+      "2 tablespoons soy sauce",
+      "1 tablespoon rice vinegar",
+      "1 teaspoon sugar",
+      "1 tablespoon cornstarch mixed with 1 tablespoon water",
+      "2 tablespoons vegetable oil"
+    ],
+    "directions": [
+      "In a small bowl, mix soy sauce, vinegar, and sugar to make the sauce.",
+      "Heat oil in a wok and stir-fry the chicken until cooked through; remove and set aside.",
+      "In the same wok, sauté garlic, ginger, and dried chilies until fragrant.",
+      "Return chicken to the wok, add the peanuts and the sauce mixture.",
+      "Stir in the cornstarch slurry and cook until the sauce thickens and coats the chicken.",
+      "Serve hot with steamed rice."
+    ],
+    "image_description": "This image displays a large, dark wok filled with a generous portion of Kung Pao Chicken, featuring bite-sized pieces of chicken coated in a glossy, reddish-brown sauce. The dish is visibly studded with numerous dried red chili peppers, whole peanuts, and slices of onion, indicating a spicy and textured preparation. The surrounding ingredients, including bowls of sugar, soy sauce, garlic, and more chilies, are arranged around the central wok on a dark surface, highlighting the key components of the recipe."
+  },
+  {
+    "id": 102,
+    "name": "Mapo Tofu",
+    "cuisine": "Chinese (Szechuan)",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "15 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "400g soft tofu, cubed",
+      "100g ground pork or beef",
+      "2 tablespoons Doubanjiang (spicy bean paste)",
+      "1 tablespoon soy sauce",
+      "1 teaspoon Szechuan peppercorns, crushed",
+      "2 green onions, chopped",
+      "1 cup chicken broth",
+      "1 tablespoon cornstarch slurry"
+    ],
+    "directions": [
+      "Brown the ground meat in a wok over medium-high heat.",
+      "Add the spicy bean paste and peppercorns, stirring until fragrant and the oil turns red.",
+      "Pour in the chicken broth and soy sauce; bring to a simmer.",
+      "Gently add the tofu cubes and simmer for 5 minutes.",
+      "Stir in the cornstarch slurry to thicken the sauce.",
+      "Garnish with green onions and serve."
+    ],
+    "image_description": "This image displays a large, generous portion of Mapo Tofu served in a wide, dark skillet. The dish features numerous cubes of white tofu, browned ground meat, and chopped green onions, all coated in a glossy, deep red chili oil sauce. The presentation is rustic and abundant, surrounded by raw ingredients like fresh scallions, dried red chilies, and star anise, highlighting the dish's spicy and savory components."
+  },
+  {
+    "id": 103,
+    "name": "Beef and Broccoli",
+    "cuisine": "Chinese (Cantonese)",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "10 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "300g flank steak, thinly sliced against the grain",
+      "2 cups broccoli florets",
+      "2 tablespoons oyster sauce",
+      "1 tablespoon soy sauce",
+      "1 tablespoon ginger, minced",
+      "1 tablespoon cornstarch",
+      "2 tablespoons vegetable oil"
+    ],
+    "directions": [
+      "Toss beef slices with cornstarch and a splash of soy sauce; let sit for 10 minutes.",
+      "Blanch broccoli in boiling water for 2 minutes, then drain.",
+      "Heat oil in a wok and sear beef at high heat until browned; remove.",
+      "Stir-fry ginger for 30 seconds, then add broccoli, oyster sauce, and soy sauce.",
+      "Return beef to the wok and toss everything together for 1 minute.",
+      "Serve immediately."
+    ],
+    "image_description": "This image displays a large, dark skillet filled with a generous portion of sliced, medium-rare beef and vibrant green broccoli florets, garnished with sliced mushrooms. The dish is presented on a wooden board, surrounded by small bowls containing condiments like oyster sauce and minced ginger, along with asparagus spears and chopsticks. The visual style is that of a hand-drawn illustration, featuring handwritten recipe notes and labels pointing to the various ingredients."
+  },
+  {
+    "id": 104,
+    "name": "General Tso's Chicken",
+    "cuisine": "Chinese-American",
+    "servings": 3,
+    "prep_time": "25 mins",
+    "cook_time": "15 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "500g chicken thighs, cut into bite-sized pieces",
+      "1/2 cup cornstarch (for coating)",
+      "1/4 cup soy sauce",
+      "2 tablespoons rice vinegar",
+      "2 tablespoons sugar",
+      "1 tablespoon ginger-garlic paste",
+      "Oil for deep frying",
+      "Dried red chilies to taste"
+    ],
+    "directions": [
+      "Coat chicken pieces thoroughly in cornstarch.",
+      "Deep fry chicken in hot oil until crispy and golden; drain on paper towels.",
+      "In a separate pan, sauté ginger, garlic, and chilies.",
+      "Add soy sauce, vinegar, and sugar; simmer until the sugar dissolves.",
+      "Toss the crispy chicken into the sauce until fully coated.",
+      "Serve over white rice."
+    ],
+    "image_description": "This image displays a generous portion of General Tso's Chicken, featuring bite-sized pieces of chicken coated in a glossy, amber-colored sauce. The dish is garnished with whole roasted garlic cloves, dried red chili peppers, and scattered white sesame seeds, highlighting its spicy and savory profile. It is served in a rustic brown bowl alongside a mound of white steamed rice, which is also topped with sliced red chili peppers for visual contrast."
+  },
+  {
+    "id": 105,
+    "name": "Pork Potstickers (Dumplings)",
+    "cuisine": "Chinese",
+    "servings": 4,
+    "prep_time": "40 mins",
+    "cook_time": "15 mins",
+    "total_time": "55 mins",
+    "ingredients": [
+      "20-25 dumpling wrappers",
+      "300g ground pork",
+      "1 cup cabbage, finely shredded",
+      "1 tablespoon soy sauce",
+      "1 teaspoon sesame oil",
+      "1 teaspoon ginger, grated",
+      "2 tablespoons vegetable oil",
+      "1/4 cup water"
+    ],
+    "directions": [
+      "Mix pork, cabbage, soy sauce, sesame oil, and ginger in a bowl.",
+      "Place a teaspoon of filling in the center of a wrapper, moisten edges, and fold/pleat to seal.",
+      "Heat oil in a flat skillet and arrange dumplings in a single layer.",
+      "Fry for 2 minutes until bottoms are golden.",
+      "Pour in water and immediately cover with a lid to steam for 5-7 minutes.",
+      "Remove lid and cook until water evaporates and bottoms are crispy again."
+    ],
+    "image_description": "This image displays a serving of pork potstickers arranged in a dark, seasoned cast-iron skillet. The dumplings feature pleated dough wrappers with golden-brown, crispy bottoms, garnished with toasted sesame seeds and resting on a bed of wilted green vegetables. A small ceramic bowl of dark dipping sauce, likely soy-based, with a wooden spoon, is nestled among the dumplings, completing the rustic presentation."
+  },
+  {
+    "id": 106,
+    "name": "Hot and Sour Soup",
+    "cuisine": "Chinese",
+    "servings": 4,
+    "prep_time": "15 mins",
+    "cook_time": "15 mins",
+    "total_time": "30 mins",
+    "ingredients": [
+      "4 cups chicken or vegetable broth",
+      "1/2 cup tofu, cut into matchsticks",
+      "1/4 cup bamboo shoots, sliced",
+      "2 tablespoons soy sauce",
+      "1/4 cup rice vinegar",
+      "1 teaspoon white pepper",
+      "1 egg, beaten",
+      "2 tablespoons cornstarch slurry"
+    ],
+    "directions": [
+      "Bring broth to a boil in a large pot.",
+      "Add tofu, bamboo shoots, soy sauce, and white pepper.",
+      "Stir in the cornstarch slurry and simmer until thickened.",
+      "Slowly drizzle in the beaten egg while stirring gently to create ribbons.",
+      "Stir in the rice vinegar at the very end to preserve the 'sour' punch.",
+      "Garnish with green onions."
+    ],
+    "image_description": "The image displays a large, dark-colored pot filled with a rich, orange-brown broth, suggesting a hearty and substantial portion. The soup is generously topped with numerous cubes of white tofu, a whole raw egg yolk, and scattered chopped green onions. Surrounding the main pot are smaller bowls containing individual ingredients like sliced green onions, a dark sauce, and what appears to be rice or starch, presented in a flat-lay style."
+  },
+  {
+    "id": 107,
+    "name": "Chow Mein",
+    "cuisine": "Chinese",
+    "servings": 2,
+    "prep_time": "15 mins",
+    "cook_time": "10 mins",
+    "total_time": "25 mins",
+    "ingredients": [
+      "200g chow mein noodles",
+      "1 cup cabbage, sliced",
+      "1 carrot, julienned",
+      "2 tablespoons soy sauce",
+      "1 tablespoon oyster sauce",
+      "1 teaspoon sugar",
+      "2 tablespoons vegetable oil"
+    ],
+    "directions": [
+      "Boil noodles according to package instructions, drain, and set aside.",
+      "Heat oil in a wok and stir-fry cabbage and carrots for 3 minutes.",
+      "Add the noodles to the wok.",
+      "Mix soy sauce, oyster sauce, and sugar, then pour over the noodles.",
+      "Toss at high heat for 2-3 minutes until noodles are slightly charred and well coated.",
+      "Serve hot."
+    ],
+    "image_description": "This image displays a large, generous portion of vegetable Chow Mein served on a rustic, speckled ceramic plate. The dish features glossy, brown soy-sauce coated noodles tossed with a vibrant mix of stir-fried vegetables, including bright orange carrot sticks, green broccoli florets, green beans, and white napa cabbage. The presentation is enhanced by a dark, moody background with wooden chopsticks, a small bowl of dipping sauce, and a side dish, highlighting the rich, contrasting colors of the meal."
+  },
+  {
+    "id": 108,
+    "name": "Wonton Soup",
+    "cuisine": "Chinese (Cantonese)",
+    "servings": 3,
+    "prep_time": "30 mins",
+    "cook_time": "10 mins",
+    "total_time": "40 mins",
+    "ingredients": [
+      "12-15 frozen or fresh wontons",
+      "4 cups chicken broth",
+      "1 tablespoon soy sauce",
+      "1/2 teaspoon sesame oil",
+      "1/2 cup bok choy leaves",
+      "Green onions for garnish"
+    ],
+    "directions": [
+      "Bring chicken broth and soy sauce to a boil in a pot.",
+      "Add the wontons and simmer for 5 minutes (or until they float).",
+      "Add bok choy and cook for 1 minute until wilted.",
+      "Turn off heat and stir in sesame oil.",
+      "Ladle into bowls and garnish with green onions."
+    ],
+    "image_description": "This image displays a top-down view of three individual bowls of wonton soup, each containing several pleated wontons, chopped green onions, and a clear broth. The dish is presented on a wooden board surrounded by an array of small bowls holding various ingredients and seasonings, including fresh bok choy, sliced ham, soy sauce, sesame oil, and different types of salt and spices. The overall presentation is rustic and abundant, with a color palette dominated by the greens of the vegetables, the pale yellow of the wontons, and the earthy tones of the ceramic bowls and wooden board."
+  },
+  {
+    "id": 109,
+    "name": "Honey Walnut Shrimp",
+    "cuisine": "Chinese (Hong Kong Style)",
+    "servings": 3,
+    "prep_time": "20 mins",
+    "cook_time": "15 mins",
+    "total_time": "35 mins",
+    "ingredients": [
+      "500g large shrimp, peeled and deveined",
+      "1/2 cup cornstarch",
+      "2 eggs, beaten",
+      "1/4 cup mayonnaise",
+      "1 tablespoon honey",
+      "1 tablespoon condensed milk",
+      "1/2 cup candied walnuts",
+      "Oil for frying"
+    ],
+    "directions": [
+      "Dip shrimp in egg, then coat with cornstarch.",
+      "Fry shrimp in hot oil until golden and crispy; drain.",
+      "In a large bowl, whisk together mayonnaise, honey, and condensed milk.",
+      "Toss the warm shrimp and candied walnuts into the sauce until evenly coated.",
+      "Serve immediately, usually garnished with steamed broccoli."
+    ],
+    "image_description": "This dish features plump, orange-pink shrimp, some with heads and tails intact, coated in a glossy, light-brown sauce and drizzled with a creamy yellow dressing. The shrimp are mixed with vibrant green broccoli florets, whole walnuts, and halved hard-boiled eggs, all served in a large, shallow blue-grey bowl. The presentation is abundant and colorful, with a few walnuts scattered on the surface beside the bowl, suggesting a generous portion size."
+  }
+]
