@@ -1,0 +1,38 @@
+[project]
+name = "multimodal-restaurant-agents"
+version = "1.0.0"
+description = "Restaurant and recipe recommendations with multimodal RAG, specialized agents, and MCP."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "chromadb==1.5.9",
+    "fastmcp==4.2.7",
+    "gradio==6.33.0",
+    "langchain-chroma==1.2.0",
+    "langchain-core==1.9.2",
+    "langchain-ollama==1.2.0",
+    "langchain-openai==1.8.8",
+    "langgraph==1.2.25",
+    "matplotlib==3.11.2",
+    "mcp==2.3.0",
+    "numpy==2.5.5",
+    "ollama==0.6.5",
+    "openai==3.66.0",
+    "pillow==13.0.0",
+    "pydantic==2.14.4",
+    "requests==2.34.2",
+    "sentence-transformers==6.3.0",
+    "tenacity==9.2.1",
+    "torch==2.15.0",
+    "torchvision==0.29.2",
+    "transformers==5.27.0",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "ipykernel==7.4.0",
+    "nbconvert==7.17.2",
+]

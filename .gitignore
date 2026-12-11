@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Generated: build it again with 02_multimodal_rag/01_build_vector_index.ipynb
+data/chroma_multimodal/
+
+# Backups and test files of the knowledge base manager
+*.bak
+01_structured_data/restaurants_structured_unit_test.json
+
+# Local files
+.env
+.gradio/
+.DS_Store
